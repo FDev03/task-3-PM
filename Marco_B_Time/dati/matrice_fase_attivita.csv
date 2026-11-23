@@ -1,0 +1,9 @@
+attivita,Inception,Elaboration,Construction,Transition,totale_ore,totale_pm
+Management,89.7,307.6,811.6,179.4,1388.3,9.13
+Environment/CM,64.1,205.0,405.8,64.1,739.0,4.86
+Requirements,243.5,461.3,649.3,51.3,1405.3,9.25
+Design,121.7,922.7,1298.6,51.3,2394.2,15.75
+Implementation,51.3,333.2,2759.4,243.5,3387.4,22.29
+Assessment,51.3,256.3,1947.8,307.6,2562.9,16.86
+Deployment,19.2,76.9,243.5,384.4,724.0,4.76
+Totale,640.7,2562.9,8116.0,1281.5,12601.1,82.90
