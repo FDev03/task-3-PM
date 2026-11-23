@@ -1,0 +1,3 @@
+# Slide A4. LCA approves the architecture and C1 builds the base modules
+
+E2 closes with the deployment plan and with the detailed Construction plan, which turns the Construction packages into WPs of at most ten working days and feeds the LCA package. LCA approves the architecture and the plan. C1 then builds module A, configuration and access, and module B, members and certificates, because every other module reads users and members. The integration WP collects the two modules into the alpha 1 release, which is shown to the association. Each module WP is complete when all its Task 1 processes are coded, unit tested, reviewed and merged.

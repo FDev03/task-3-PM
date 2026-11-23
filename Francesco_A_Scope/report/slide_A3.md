@@ -1,0 +1,3 @@
+# Slide A3. E1 tests the provider interfaces and E2 builds the architecture
+
+E1 ends by testing the two external integrations, the booking service and the payment provider, before the architecture depends on them. It also defines the data model of the 16 logical files and drafts the architecture. An inspection of the requirements and of the draft finds defects while they are still cheap to fix. From E2 onwards the WPs are planning packages, detailed at the end of E1. E2 builds the components where a failure would cost most, payments and medical certificates, tests the architecture on them and runs the Post-Architecture re-estimate promised in Task 2.
