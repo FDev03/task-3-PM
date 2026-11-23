@@ -1,6 +1,6 @@
-# Proposte di Marco per il kickoff (lun 23/11): K1, K2, K6
+# Proposte di Marco per il kickoff (lun 23/11): K1–K7
 
-Ogni proposta ha alternative, scelta consigliata e motivazione. I numeri vengono dagli script in `script/` (calcoli a precisione piena). Dopo la riunione la decisione presa va in `comune/KICKOFF.md`.
+K1, K2 e K6 le propone Marco. K3 (Giorgio), K4, K5 e K7 (Francesco) qui sono la posizione di Marco, da confrontare con le loro proposte in riunione: la parte B ne dipende (durate, codici, dimensione dei WP). Ogni proposta ha alternative, scelta consigliata e motivazione. I numeri vengono dagli script in `script/` (calcoli a precisione piena). Dopo la riunione la decisione presa va in `comune/KICKOFF.md`.
 
 ---
 
@@ -55,6 +55,80 @@ Se il gruppo preferisce restare a 18 mesi (opzione A), la decisione va motivata 
 
 ---
 
+## K3 – Ruoli del team (propone Giorgio, posizione di Marco)
+
+**Da dove partire:** la matrice top-down dice quante persone servono per attività in ogni fase: ore ÷ (mesi × 152). Associando le attività della Tabella 57 ai ruoli si ottiene il fabbisogno medio per ruolo:
+- Management → PM;
+- Requirements e metà del Design → architetto/analista;
+- Implementation, Environment/CM, metà del Design e Deployment → sviluppatori;
+- Assessment → tester.
+
+| Ruolo | Inception | Elaboration | Construction | Transition |
+|---|---|---|---|---|
+| PM – Project manager | 0,33 | 0,38 | 0,60 | 0,67 |
+| ARC – Architetto/analista | 1,13 | 1,14 | 0,97 | 0,29 |
+| DEV – Sviluppatori | 0,73 | 1,33 | 3,02 | 2,67 |
+| TST – Tester | 0,19 | 0,32 | 1,45 | 1,14 |
+| **Totale** (= profilo del Task 2) | **2,38** | **3,18** | **6,03** | **4,76** |
+
+*Persone equivalenti a tempo pieno, medie sulla fase. Il totale coincide con il profilo 2,4 / 3,2 / 6,0 / 4,8 del Task 2. La metà del Design a ARC e metà a DEV è un'ipotesi.*
+
+**Proposta:**
+
+| id_ruolo | Ruolo | Tipo | Quantità | Disponibilità | Costo orario |
+|---|---|---|---|---|---|
+| PM | Project manager | limitata | 1 | 60% | 32,9 € |
+| ARC | Architect / analyst | limitata | 1 | 100% | 32,9 € |
+| DEV | Developer | limitata | 3 | 100% | 32,9 € |
+| TST | Tester | limitata | 1 | 100% | 32,9 € |
+
+- **Il team:** 5 tecnici (ARC, 3 DEV, TST) presi dai 5–6 sviluppatori dell'azienda, più un PM a tempo parziale, che è il carico di management della Construction. Ipotesi: il PM non è uno dei 5–6 sviluppatori.
+- **Il picco:** la capacità è 5,6 persone contro le 6,0 che servono in media in Construction. È il picco del problema 2 di `DATI_DI_PARTENZA.md`, e lo risolve Giorgio con il livellamento. Una leva possibile è aggiungere il sesto sviluppatore dell'azienda solo in Construction. La lezione 08 la chiama "add resources" e dice che di solito non si può fare, ma qui la persona è già in azienda.
+- **Costo orario uguale per tutti** (5.000 € / 152 h = 32,9 €/h), come nel Task 2. Tariffe diverse per ruolo cambierebbero il totale di 414,5 k€ già consegnato.
+
+---
+
+## K4 – Criterio di scomposizione e codici dei WP (propone Francesco, posizione di Marco)
+
+**Proposta: per fasi, poi iterazioni, poi moduli, poi attività.** Con la decomposizione della lezione 08 vuol dire:
+- **by phases** ai livelli 1–2: fasi RUP e iterazioni (K6);
+- **by parts/functions** al livello 3: i moduli A–F del Task 1;
+- al livello 4 i WP, uno per attività della Tabella 57.
+
+| Livello | Contenuto | Esempio di `wbs_id` |
+|---|---|---|
+| 1 | 1 Project management (trasversale, `fase = PM`), 2 Inception, 3 Elaboration, 4 Construction, 5 Transition | `4` |
+| 2 | Management per fase (come la Tabella 50: AA…AD). Nelle fasi, le iterazioni I1, E1–E2, C1–C3, T1–T2 | `4.1` = C1 |
+| 3 | Moduli dell'iterazione, più un nodo "integration and release" per iterazione | `4.1.1` = modulo A in C1 |
+| 4 | WP: requirements, design, implementation, assessment del modulo | `4.1.1.2` = design di A in C1 |
+
+**Milestone** come ultimo figlio della loro fase o iterazione, per esempio `2.9` LCO, `3.9` LCA, `4.1.9` Alpha 1, `4.9` IOC, `5.9` PRR.
+
+**Perché:**
+- Ogni WP cade in una sola cella della matrice top-down (fase × attività × modulo), quindi la stima è immediata e il totale torna con il Task 2.
+- I summary task (fasi, iterazioni, moduli) hanno senso per il cliente, mentre i WP servono al team (08/33: livelli diversi per pubblici diversi).
+- È la struttura della WBS MBASE/RUP del manuale (Tabella 50), adattata al progetto invece di copiata (08: peccati 4 e 5).
+
+**Il problema da dire al kickoff: quanti WP?** Ci sono 12.601 ore di lavoro:
+- con la regola 8/80 (massimo 80 ore-persona per WP) servono **almeno 158 WP** (12.601 ÷ 80);
+- con WP di al massimo 10 giorni lavorativi e 2 persone (152 h) ne servono **almeno 83**.
+
+In entrambi i casi le descrizioni dei task non stanno in 2–3 slide (K5, decisione aperta fino al 30/11). Proposta: applicare la regola del periodo di reporting (K7) come vincolo duro, cioè durata ≤ 10 giorni lavorativi. La 8/80 resta un riferimento: con 2 persone un WP di 10 giorni arriva a 152 ore. Così i WP sono circa 80–100 e le descrizioni vanno in appendice. I WP di management e CM durano quanto la loro fase o iterazione (come nella Tabella 50) e sono l'eccezione dichiarata.
+
+---
+
+## K5 – Campi delle descrizioni dei task (propone Francesco, posizione di Marco)
+
+**Proposta:** le colonne che `controlli.py --genera-descrizioni` crea già, cioè ID, nome, deliverable, criterio di completamento, effort, durata, predecessori, risorse, descrizione. Due ritocchi:
+- **effort in ore-persona** invece che in PM: i WP sono piccoli, e 0,4 PM si legge peggio di 61 h;
+- **predecessori con tipo e lag** dove non sono FS semplici, per esempio `3.1.4 FS+10`.
+
+Facoltativa una colonna "critico" (sì/no), dal `cpm.csv`.
+
+**Dove:** si decide il 30/11. Con 80–100 WP (K4) la risposta è quasi certamente l'appendice.
+
+---
+
 ## K6 – Numero di iterazioni per fase (decisione B3)
 
 Regole della lezione 08 per il RUP, applicate al nostro progetto:
@@ -89,3 +163,18 @@ Le release interne alpha e beta sono quelle della WBS MBASE/RUP del manuale COCO
 - con una sola release non si applica nemmeno il +15% della Transition.
 
 Lo diciamo nella slide 8.
+
+---
+
+## K7 – Periodo di reporting (propone Francesco, posizione di Marco)
+
+| Opzione | WP massimo (regola del periodo di reporting) | Status meeting in 17,7 mesi | Contro |
+|---|---|---|---|
+| Settimanale | 5 giorni lavorativi | circa 75 | Molti più WP (circa 160–190) e più lavoro di controllo, il micromanagement della lezione 08. Il management è solo il 10–14% dell'effort |
+| **Ogni due settimane** | 10 giorni lavorativi | circa 38 | — |
+| Mensile | 20 giorni lavorativi | circa 18 | WP troppo grandi da controllare. Un'iterazione di Construction (56–64 giorni) avrebbe solo 3 controlli |
+
+**Proposta: ogni due settimane.**
+- Il WP massimo è di 10 giorni lavorativi, il limite alto della regola "1–10 giorni" del prof.
+- A ogni status meeting un WP è finito, iniziato o non iniziato, e nessun WP risulta "iniziato" per due riunioni di fila (08/40).
+- Ogni iterazione ha 5–6 status meeting. Nel Task 4 il reporting period diventa il passo della curva BCWS e dei controlli di earned value (lezione 10).
