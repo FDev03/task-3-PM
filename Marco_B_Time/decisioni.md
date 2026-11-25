@@ -2,7 +2,7 @@
 
 Formato in `comune/REGOLE.md`, sezione 4. Codici provvisori B1, B2… Francesco li rinumera da DEC-25 all'assemblaggio.
 
-Stato al 23/11: **bozze**. Le proposte K1, K2 e K6 si decidono al kickoff. I segnaposto `[[…]]` si riempiono dopo la WBS (gio 26/11) o dopo il livellamento (lun 30/11).
+Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al walkthrough della parte A. B1, B3, B5–B8 sono calcolate sulla **bozza** della WBS di Francesco (55 WP, 8 milestone): si ricalcolano con `script/stime.py` e `script/cpm.py` quando la WBS si congela (gio 26/11). B9 e il BAC di B10 aspettano il livellamento (lun 30/11).
 
 ---
 
@@ -15,12 +15,17 @@ Stato al 23/11: **bozze**. Le proposte K1, K2 e K6 si decidono al kickoff. I seg
 - **Scelta:** 3.
   - Top-down: l'effort COCOMO II si divide per fase e attività (manuale COCOMO II.2000, Tabella 57) e per modulo (quota di UFP del Task 1).
   - Management, Environment/CM e Deployment restano trasversali.
-  - Controllo bottom-up sui WP dell'Elaboration `[[dopo la WBS: celle scelte e scarto]]`.
+  - Ogni cella si divide tra i WP che la coprono secondo `mappa_tabella57.csv` di Francesco (fa parte della WBS): prima le ore fisse (revisione PVOL 16 h, richiesta delle credenziali 8 h), poi il resto in proporzione ai pesi.
+  - Controllo bottom-up su un campione di 9 WP dell'iterazione E1, quelli dettagliati e più vicini (rolling wave, A5): le sei baseline dei requisiti, i due spike e la valutazione del framework. È una stima per giudizio del team, con ipotesi esplicite (`script/stime.py`, `dati/controllo_bottomup.csv`):
+    - baseline del modulo = processi del Task 1 × 4 h (2 h di flussi dell'ARC, 1 h di criteri di accettazione del TST, 1 h di revisione) + 10 h di workshop e approvazione;
+    - spike = 5 giorni di uno sviluppatore;
+    - valutazione = 3 framework × 2 persone × 2 giorni di prototipo, più un giorno di confronto per 2 persone.
+  - Le ipotesi orarie sono del team e vanno confermate da Marco prima del walkthrough.
 - **Motivazione:**
   - Il top-down rispetta il totale validato e la diseconomia di scala (11,1 PM che sei stime separate perderebbero, Task 2 slide 14).
   - La WBS serve anche alla stima bottom-up (08/31). Il confronto dice se la WBS ha dimenticato lavoro (08/103, peccato 2) o se COCOMO è prudente.
   - Presentata come la matrice componente × fase della lezione 06 (06/12).
-- **Effetto sui numeri:** totale 82,90 PM = 12.601,1 h = 414.511 €, uguale al Task 2. Trasversali 18,76 PM. Scarto bottom-up `[[x%]]`: se supera il 10% si spiega nella slide 7 e si tiene il top-down, perché è la stima validata. La differenza diventa un'indicazione per la ristima a LCA.
+- **Effetto sui numeri:** totale 82,90 PM = 12.601,1 h = 414.511 €, uguale al Task 2. Trasversali 18,76 PM. Bottom-up sul campione **638 h contro 652 h top-down (−2,1%)**. Per singolo WP lo scarto va da −11% (modulo C) a +12% (modulo A). Il top-down divide per UFP, il bottom-up conta i processi: A ha molti processi semplici (17 processi, 74 UFP), C pochi processi complessi (22 processi, 117 UFP). Sul totale i due metodi si compensano, quindi si tiene il top-down, che è la stima validata. La differenza per modulo è un'indicazione per il dettaglio di E2 e per la ristima a LCA.
 - **Dove compare:** slide 7, report slide 7.
 
 ### B2 – Calendar and working hours
@@ -58,7 +63,9 @@ Stato al 23/11: **bozze**. Le proposte K1, K2 e K6 si decidono al kickoff. I seg
   - Construction: 3 incrementi bilanciati e ordinati per dipendenze. Con 6 si integrerebbe sei volte, con 2 il riscontro arriverebbe tardi.
   - Transition: beta test con l'associazione.
   - Alpha e beta sono le release della WBS MBASE/RUP (Tabella 50).
-- **Effetto sui numeri** (giorni lavorativi): E1 ≈ E2 ≈ 53. C1 58, C2 64, C3 56. T1 ≈ T2 ≈ 18.
+- **Effetto sui numeri** (giorni lavorativi). Con la WBS le ore delle iterazioni sono note, quindi i riferimenti COCOMO per iterazione si dividono in proporzione alle ore (a squadra costante nella fase):
+  - riferimenti: I1 35, E1 51, E2 56, C1 55, C2 60, C3 62, T1 15, T2 20;
+  - piano iniziale (CPM senza risorse): I1 34, E1 25, E2 44, C1 59, C2 60, C3 54, T1 18, T2 20.
 - **Dove compare:** slide 8, report slide 8 (e la struttura della WBS, slide 3–4).
 
 ### B4 – Complexity increments of 5%
@@ -87,7 +94,11 @@ Stato al 23/11: **bozze**. Le proposte K1, K2 e K6 si decidono al kickoff. I seg
   - FS con lag per le attese di terzi (credenziali API di prenotazione, circa 10 gg, da verificare).
   - SF non usato.
 - **Motivazione:** solo FS allungherebbe il piano in modo artificiale, e il margine è di poche settimane. Il lag modella l'attesa, che è durata senza effort (08/52).
-- **Effetto sui numeri:** `[[dopo la WBS: numero di vincoli per tipo, lunghezza del percorso critico]]`. Nel frammento di esempio il percorso critico passa per l'attesa del fornitore.
+- **Effetto sui numeri:**
+  - 110 vincoli: 77 FS, 13 SS, 20 FF, nessun SF. 26 hanno un lag. Ognuno ha il suo motivo in `dati/dipendenze.csv`.
+  - I WP di gestione di ogni iterazione iniziano con l'iterazione (FS) e finiscono con il suo ultimo WP (FF): sono lavoro "di livello" (A5), quindi sono critici per costruzione. Nel deck si guarda il **percorso critico tecnico**.
+  - Il piano iniziale dura **314 giorni lavorativi (15,7 mesi)**, dal 1/2/2027 al 17/5/2028.
+  - L'attesa delle credenziali (lag di 10 giorni) ha solo 2 giorni di slack: un ritardo del fornitore di più di 2 giorni sposta la fine di E1.
 - **Dove compare:** slide 6 e 9, report slide 6 e 9.
 
 ### B6 – Milestones
@@ -103,37 +114,74 @@ Stato al 23/11: **bozze**. Le proposte K1, K2 e K6 si decidono al kickoff. I seg
   - La ristima Post-Architecture è un WP che finisce in LCA.
   - L'inizio della stagione è una scadenza, non una milestone del progetto.
 - **Motivazione:** mantiene le promesse del Task 2 (slide 18, punti 4 e 5) e dà al Task 4 un punto di controllo ogni 2–3 mesi.
-- **Effetto sui numeri:** `[[date in mesi dall'inizio dopo il CPM]]`.
+- **Effetto sui numeri** (piano iniziale, giorno lavorativo e mese dall'inizio, con il mese = 20 giorni):
+
+  | Milestone | Giorno | Mese | Data |
+  |---|---|---|---|
+  | LCO | 34 | 1,7 | 18/3/2027 |
+  | Framework scelto | 41 | 2,1 | 30/3/2027 |
+  | Credenziali ricevute | 45 | 2,3 | 5/4/2027 |
+  | LCA | 103 | 5,2 | 25/6/2027 |
+  | Alpha 1 | 162 | 8,1 | 30/9/2027 |
+  | Alpha 2 | 222 | 11,1 | 4/1/2028 |
+  | IOC | 276 | 13,8 | 21/3/2028 |
+  | PRR | 314 | 15,7 | 17/5/2028 |
+
+  Le date cambiano dopo il livellamento.
 - **Dove compare:** slide 6, 10 e 16, report slide 6, 10 e 16.
 
 ### B7 – Positioning of non-critical work packages
-- **Contesto:** un WP con slack si può mettere ASAP, ALAP o in una data fissa. Si sceglie guardando rischi, flusso di cassa e saturazione delle risorse (08/81–84).
+- **Contesto:** un WP con slack si può mettere ASAP o ALAP. Si sceglie guardando rischi, flusso di cassa e saturazione delle risorse (08/81–84).
 - **Alternative:**
   1. tutto ASAP (default dello strumento);
   2. ASAP per i rischi, ALAP dove conviene.
-- **Scelta:** 2.
-  - ASAP per le integrazioni rischiose: richiesta delle credenziali, spike su pagamenti e prenotazioni, modulo E in C2.
-  - ALAP per WP senza rischio con molto slack, per esempio la revisione PVOL dopo la scelta del framework e i manuali utente in Construction. `[[lista finale dopo il CPM]]`
-- **Motivazione:** un rischio scoperto presto si gestisce con lo slack. Gli ALAP spostano costi in avanti (cassa) e lasciano spazio al livellamento di Giorgio.
-- **Effetto sui numeri:** `[[nessuno sulla fine, effetto sul profilo delle risorse prima del livellamento]]`.
+- **Scelta:** 2. ASAP per tutto, tranne due WP in ALAP:
+  - **ASAP per rischio:**
+    - richiesta delle credenziali (2.1.12) e spike su prenotazioni e pagamenti (2.1.14, 2.1.15);
+    - revisione PVOL (2.1.11): ha 50 giorni di slack ma resta ASAP, perché il Task 2 l'ha promessa alla scelta del framework;
+    - modulo E dei pagamenti (3.2.3, 18 giorni di slack).
+  - **ALAP per saturazione** di architetti e sviluppatori, che negli stessi giorni lavorano sul percorso critico:
+    - piano di deployment (2.2.7, 7 giorni di slack, durante la baseline architetturale);
+    - preparazione della Transition (3.3.7, 8 giorni, durante l'integrazione della beta).
+- **Motivazione:**
+  - Un rischio scoperto presto si assorbe con lo slack, uno scoperto tardi no.
+  - Il flusso di cassa non decide niente: quasi tutto il costo è personale, che si paga comunque.
+  - Spostare in avanti due WP senza rischio libera persone proprio quando servono ai WP critici, e lascia a Giorgio spazio per livellare.
+- **Effetto sui numeri:** nessuno sulla fine (gli ALAP usano solo slack). Sposta 77 h di ARC+DEV (2.2.7) e 244 h (3.3.7) verso la fine delle loro iterazioni.
 - **Dove compare:** slide 10, report slide 10.
 
 ### B8 – Nominal people per work package
-- **Contesto:** la durata di un WP dipende da quante persone ci lavorano. Prima del livellamento si usa un numero "nominale".
+- **Contesto:** la durata di un WP dipende da quante persone ci lavorano (durata ≠ effort, 08/52). Prima del livellamento si usa un numero "nominale".
 - **Alternative:**
   1. tutti i WP con le persone medie della fase;
-  2. 1–2 persone per WP, secondo il tipo.
-- **Scelta:** 2.
-  - Da 1 a 2 persone sui WP di modulo.
-  - 1 persona a tempo parziale sui WP trasversali (management, CM).
-  - Il controllo è il profilo del Task 2: 2,4 / 3,2 / 6,0 / 4,8.
-- **Motivazione:** WP piccoli (regola 8/80 e periodo di reporting) con troppe persone perdono responsabilità (regola "if it's useful", 08/41).
-- **Effetto sui numeri:** `[[picco del piano iniziale contro 6,0]]`.
+  2. persone per tipo di WP, con le disponibilità dei ruoli di K3.
+- **Scelta:** 2 (`script/stime.py`, dizionario `PERSONE`). Le persone sono la somma delle disponibilità dei ruoli: PM vale 0,7, ARC, DEV e TST valgono 1. Per tipo di WP:
+  - **WP dettagliati (I1, E1):** il minimo che tiene il WP entro 10 giorni lavorativi (K7), una persona per ruolo indicato in `wbs.csv`. Per esempio la baseline del modulo C (110 h, ARC+TST) ha 2 persone e dura 7 giorni.
+  - **Construction:** una coppia ARC+DEV per modulo e una coppia TST+DEV per l'integrazione. Così in C1 il piano usa 2 ARC, 3 DEV e 1 TST, esattamente il team di K3. Il modulo C (1.124 h) ha un DEV in più.
+  - **Transition:** i 3 DEV su installazione e correzioni, coppie sul resto. Il collaudo del rilascio (4.2.3) ha l'unico tester e dura 20 giorni.
+  - **Gestione:** durano quanto la loro iterazione. Le persone sono effort ÷ (durata × 7,6), tra 0,31 e 0,66 del PM (sotto il suo 70%).
+- **Motivazione:**
+  - WP piccoli con poche persone tengono la responsabilità (08/41) e rispettano il reporting period.
+  - In Construction il piano iniziale è già vicino al team reale, così il livellamento lavora sulle eccezioni.
+- **Effetto sui numeri** (persone medie e massime nel piano iniziale, contro il profilo del Task 2):
+
+  | Fase | Media | Massimo | Task 2 |
+  |---|---|---|---|
+  | Inception | 2,4 | 6,7 | 2,4 |
+  | Elaboration | 4,9 | **17,5** | 3,2 |
+  | Construction | 6,2 | 9,6 | 6,0 |
+  | Transition | 4,4 | 6,6 | 4,8 |
+
+  - Il picco dell'Elaboration viene dalle sei baseline dei requisiti in parallelo: nessun vincolo logico le mette in fila, e i vincoli non guardano le risorse. Per questo E1 dura 25 giorni invece di 51, e il piano iniziale finisce in 15,7 mesi invece di 17,7.
+  - **Anche il PM è sovraccarico in C3:** la gestione (0,57) e il piano della Transition (3.3.8, 0,7) si sovrappongono per 22 giorni, quindi 1,27 contro 0,7.
+  - **Messaggio per Giorgio:** il livellamento deve ridare in E1 circa i 26 giorni che il piano senza risorse "guadagna". Il lavoro di E1 (1.219 h) con i 2 ARC e il TST di K3 non sta in meno di circa 50 giorni.
 - **Dove compare:** slide 8 e 10, report slide 8 e 10.
 
 ### B9 – What we hand over to Task 4
 - **Contesto:** il controllo del progetto (lezione 10) e il piano dei rischi partono dalla baseline.
-- **Scelta:** `[[dopo il livellamento]]`
+- **Scelta:** `[[dopo il livellamento]]`. Candidati dal piano iniziale (da ricontrollare sul piano livellato):
+  - percorso critico tecnico: baseline C → modello dei dati → architettura candidata → ispezione → baseline architetturale → ristima → LCA → modulo B → alpha 1 → modulo C → alpha 2 → modulo D → beta → IOC → installazione → pilota → collaudo → PRR;
+  - quasi critici (slack ≤ 5 giorni): catena delle credenziali di prenotazione (2), le altre baseline (1–3), valutazione del framework (4), componenti critici (3), modulo A (3), correzioni e formazione in T2 (4).
   - task critici e quasi critici (slack ≤ 5 gg);
   - milestone di controllo;
   - periodo di reporting (K7);
