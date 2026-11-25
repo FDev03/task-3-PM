@@ -6,6 +6,14 @@ Ogni proposta ha i criteri di scelta, le alternative, la scelta e la motivazione
 
 ## K1 – Strumento di pianificazione
 
+> **Aggiornamento 25/11.** Il prof ha indicato di usare **Microsoft Project** per i Gantt, quindi K1 non ha più alternative.
+> - **Strumento:** MS Project Professional per tutti e tre. ProjectLibre non è più un'opzione.
+> - **File di scambio:** il formato nativo `piano_iniziale.mpp`. In più un export XML (`piano_iniziale.xml`), solo come copia di riserva per chi deve aprirlo da un computer senza Project.
+> - **I CSV restano la fonte dei numeri:** il percorso critico di Project si confronta con `script/cpm.py`.
+> - **Da verificare:** la licenza (Azure Dev Tools for Teaching con l'account Insubria) e un computer Windows per ciascuno. Project non esiste per Mac: chi ha un Mac usa una macchina virtuale Windows, un PC del laboratorio o il computer di un altro del gruppo.
+>
+> Sotto resta il confronto fatto al kickoff, utile per la motivazione nel report.
+
 **Cosa deve fare lo strumento.** Deve coprire i passi della pianificazione della lezione 08, quelli che il prof mostra con MS Project:
 1. WBS con summary task e WP;
 2. vincoli FS/SS/FF/SF con lag;
