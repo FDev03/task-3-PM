@@ -61,7 +61,7 @@ Ogni decisione si scrive in `decisioni.md` della propria cartella:
 ```
 
 - Codici provvisori: A1, A2… (Francesco), B1… (Marco), C1… (Giorgio).
-- All'assemblaggio Francesco li rinumera da **DEC-25**, perché il Task 2 si è chiuso con DEC-24.
+- All'assemblaggio Francesco li rinumera da **DEC-25**, perché il Task 2 si è chiuso con DEC-24. I numeri restano interni (`decisioni.md`): nel deck e nel report, come nel Task 2, ogni riquadro inizia solo con "Decision." o "Decisions." (decisione del gruppo del 1/12). Mappa in `Francesco_A_Scope/consegna/numerazione_decisioni.md`.
 - Nel deck la decisione compare con il suo codice DEC, come nel Task 1 e nel Task 2.
 - Una decisione che cambia i numeri di un altro si comunica subito, non a fine lavoro.
 
@@ -104,7 +104,7 @@ Due regole di processo, uguali per tutte e tre le parti, prese dalle lezioni del
 - Serve anche a un'altra cosa: ognuno conosce le parti degli altri, come serve se il prof chiede di presentare.
 
 **Assemblaggio (mar 1/12 – mer 2/12 mattina)**
-- Assemblare vuol dire **unire** le slide e i paragrafi che ognuno consegna già finiti: ordine delle slide, numerazione, rinumerazione delle decisioni da DEC-25, montaggio del report .docx dai file `report/slide_NN.md`, tabella delle descrizioni generata dallo script.
+- Assemblare vuol dire **unire** le slide e i paragrafi che ognuno consegna già finiti: ordine delle slide, numerazione, rinumerazione interna delle decisioni da DEC-25 (nel deck e nel report solo "Decision." o "Decisions."), montaggio del report .docx dai file `report/slide_NN.md`, tabella delle descrizioni generata dallo script.
 - Chi assembla può fare solo **ritocchi minori**: qualche parola, un refuso, un allineamento, il formato di una o due slide.
 - Tutto il resto torna a chi ha scritto la slide (regola sotto).
 
@@ -120,7 +120,7 @@ Due regole di processo, uguali per tutte e tre le parti, prese dalle lezioni del
   - stessi numeri in slide 1, 7, 10, 13, 14, 15 e 16, e coerenti con `DATI_DI_PARTENZA.md`;
   - totale effort = 82,9 PM, oppure differenza spiegata;
   - date e milestone uguali tra Gantt iniziale, Gantt di baseline e slide 16;
-  - decisioni numerate da DEC-25 in ordine, ognuna citata nella sua slide e nel report;
+  - ogni decisione di `decisioni.md` (DEC-25…51) spiegata nel riquadro "Decision."/"Decisions." della sua slide e nel paragrafo del report;
   - nessun segnaposto `[[…]]` rimasto;
   - `python comune/controlli.py` senza errori;
   - regole del deck (sezione 2) e termini del `GLOSSARIO.md`.

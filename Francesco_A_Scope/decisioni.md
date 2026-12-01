@@ -10,7 +10,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 
 ---
 
-### A1 – Planning frame
+### A1 (DEC-25) – Planning frame
 - **Contesto:** prima della WBS il piano deve fissare il quadro in cui si decide: obiettivi, strategie e politiche, standard di lavoro, ambiente (08/4–8). Senza obiettivi precisi non si decide bene durante il progetto (08/5).
 - **Alternative:**
   1. passare direttamente alla WBS, dando il quadro per scontato dal Task 2;
@@ -28,7 +28,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Effetto sui numeri:** nessuno. Fissa i vincoli che le altre decisioni rispettano.
 - **Dove compare:** slide 2, report slide 2.
 
-### A2 – Technique for building the WBS
+### A2 (DEC-26) – Technique for building the WBS
 - **Contesto:** la WBS si può costruire top-down, bottom-up, per analogia con un progetto simile o da un template standard (08/37). L'organizzazione non ha progetti nello sport (Task 2), quindi manca un progetto analogo.
 - **Alternative:**
   1. top-down puro, partendo dal prodotto;
@@ -54,7 +54,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Effetto sui numeri:** ogni WP copre celle fase × attività × modulo della Tabella 57 (`dati/mappa_tabella57.csv`). Le celle sono coperte al 100%: 12.601 h assegnate su 12.601 h, nessuna cella scoperta. È il controllo che non manca lavoro.
 - **Dove compare:** slide 3, report slide 3.
 
-### A3 – Decomposition criterion (K4)
+### A3 (DEC-27) – Decomposition criterion (K4)
 - **Contesto:** il criterio di scomposizione decide cosa vedono gli stakeholder ai livelli alti. I summary task servono solo a comunicare e devono essere significativi per chi li legge (08/33, 08/35).
 - **Alternative** (criteri della lezione 08, 08/34):
   1. per fasi;
@@ -82,7 +82,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Effetto sui numeri:** 12 summary task (4 fasi e 8 iterazioni), 55 WP, 8 milestone, 3 livelli.
 - **Dove compare:** slide 3 e 4, report slide 3 e 4.
 
-### A4 – Explicit management and integration work packages
+### A4 (DEC-28) – Explicit management and integration work packages
 - **Contesto:** il lavoro di gestione è lavoro del progetto (08/43), e la Tabella 57 gli dà dal 10 al 14% di ogni fase. L'integrazione è una parte importante dei 11,1 PM di diseconomia di scala del Task 2 (slide 14).
 - **Alternative:**
   1. gestione e integrazione distribuite dentro i WP tecnici, come costo nascosto;
@@ -98,7 +98,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Effetto sui numeri:** nessuno sul totale (82,9 PM). Rende visibili 1.408 h di gestione e 2.354 h di integrazione.
 - **Dove compare:** slide 3 e 4, report slide 3.
 
-### A5 – Size of the work packages and level of detail
+### A5 (DEC-31) – Size of the work packages and level of detail
 - **Contesto:** WP troppo grandi non si controllano, WP troppo piccoli portano micromanagement (08/39). Le regole sono la 8/80, il reporting period e "if it's useful" (08/40–41). Applicata a tutto, la 8/80 dà 12.601 h ÷ 80 h = almeno **158 WP**.
 - **Alternative:**
   1. tutto il progetto a livello 8/80, cioè almeno 158 WP pianificati 18 mesi prima;
@@ -141,7 +141,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
   | 2.1.16 Data model | 9 → 13 | 3 | 76 | metà dei file logici modellati |
 - **Dove compare:** slide 5, report slide 5.
 
-### A6 – Optional blocks in the WBS
+### A6 (DEC-29) – Optional blocks in the WBS
 - **Contesto:** il Task 1 ha due blocchi opzionali (prenotazioni +13 UFP, news e sponsor +41 UFP) e il Task 2 ne ha dato il costo (+10 k€ e +32 k€, DEC-23). Toglierli spetta al cliente.
 - **Alternative:**
   1. blocchi dentro i WP dei moduli D e F;
@@ -161,7 +161,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
   - Anche le baseline dei requisiti D e F (2.1.6, 2.1.8) e l'integrazione della beta (3.3.6) contengono una piccola parte dei blocchi. Se il cliente li toglie, Marco ne riduce la stima.
 - **Dove compare:** slide 4 (colore dei blocchi) e descrizioni dei task, report slide 4.
 
-### A7 – Format and position of the task descriptions (K5)
+### A7 (DEC-30) – Format and position of the task descriptions (K5)
 - **Contesto:** il prof chiede esplicitamente "all the relevant task descriptions". La WBS testuale è la forma facile da usare (08/28, 08/30).
 - **Alternative:**
   1. solo ID e nome;
@@ -183,7 +183,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Effetto sui numeri:** nessuna slide di appendice nel deck. Il report ha un'appendice di 6 tabelle.
 - **Dove compare:** slide 4 (rimando), report slide 4 e appendice del report.
 
-### A8 – Reporting period (K7)
+### A8 (DEC-32) – Reporting period (K7)
 - **Contesto:** l'intervallo tra due status meeting fissa la durata massima dei WP (regola del reporting period, 08/40) e i punti di controllo per il Task 4. Lo status meeting serve a valutare l'avanzamento e a trovare problemi (lezione 10).
 - **Alternative:** ogni settimana, ogni due settimane, ogni mese. Calcolo con `script/k7_reporting.py`, un'ora a riunione con le 4,7 persone medie.
 
