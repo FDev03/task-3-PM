@@ -22,7 +22,7 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
   - **Standard di processo e di prodotto:** convenzioni di codice Java e TypeScript controllate nella pipeline, revisione di ogni modifica prima del merge, ispezione dei documenti prima di ogni milestone (lezione 10), versionamento in Git con una baseline taggata a ogni milestone, documenti tecnici in inglese e manuali utente in italiano.
   - **Ambiente:** repository, integrazione continua, ambienti di test, staging e produzione su cloud UE (WP 1.1.6 e 2.1.2, costi di Marco in B10).
   - **Strumento:** K1.
-  - **Calendario e partenza:** K2, inizio 1/2/2027 e PRR 13/7/2028, prima della stagione del 1/9/2028.
+  - **Calendario e partenza:** K2, inizio 1/2/2027. PRR nominale del Task 2 il 13/7/2028, nella baseline dopo il livellamento il 23/6/2028, prima della stagione del 1/9/2028.
   - **Task 1 e Task 2 fanno parte dell'Inception:** sono i WP 1.1.2 e 1.1.5, già completati.
 - **Motivazione:** sono le quattro attività che la lezione 08 mette prima del piano operativo. Il Task 2 ha già fissato gli obiettivi: ripeterli darebbe la sensazione di rifare il lavoro, cambiarli violerebbe `DATI_DI_PARTENZA.md`. Le politiche spiegano scelte della WBS: niente fornitori di sviluppo vuol dire niente WP di acquisizione di componenti, solo l'attesa delle credenziali di un servizio.
 - **Effetto sui numeri:** nessuno. Fissa i vincoli che le altre decisioni rispettano.
@@ -117,9 +117,28 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Motivazione:**
   - Peccato 7 (08/108): il piano macro va fatto da un capo all'altro subito, quello di dettaglio solo poche settimane alla volta, "just in time". 158 WP decisi oggi diventerebbero un piano da scaffale (peccato 6, 08/107).
   - Il dettaglio dei pacchetti ha bisogno di quello che si sa solo dopo: il framework (fine E1), l'architettura e la ristima (LCA), la beta (IOC).
-  - Nel dettaglio usiamo la 8/80 nella forma della durata, da 1 a 10 giorni (08/40). Un WP di una persona arriva così a 76 h, dentro il limite di 80. I WP dettagliati oltre 80 h (11 su 24) sono di due persone, nessuno supera i 10 giorni, e dividerli non renderebbe più facile né stimarli né assegnarli né controllarli: regola "if it's useful".
-  - Ogni WP ha al massimo due ruoli e un responsabile, perché i WP grandi assegnati a molte persone perdono la responsabilità (08/41).
-- **Effetto sui numeri:** 55 WP invece di almeno 158. 24 dettagliati, tutti entro i 10 giorni con le persone ipotizzate in `dimensione_wp.csv`. I WP di gestione sono l'eccezione: durano per costruzione quanto l'iterazione che gestiscono.
+  - Nel dettaglio usiamo la 8/80 nella forma della durata, da 1 a 10 giorni (08/40). Un WP di una persona arriva così a 76 h, dentro il limite di 80. I WP dettagliati oltre 80 h (11 su 24) sono di almeno due persone, nel piano iniziale nessuno supera i 10 giorni, e dividerli non renderebbe più facile né stimarli né assegnarli né controllarli: regola "if it's useful".
+  - Ogni WP ha al massimo due ruoli e un solo responsabile, perché i WP grandi assegnati a molte persone perdono la responsabilità (08/41). Dopo il livellamento le persone su un WP possono essere di più (fino a 6, decisioni C5 e C6), ma il responsabile resta uno.
+- **Effetto sui numeri:** 55 WP invece di almeno 158. 24 dettagliati, tutti entro i 10 giorni nel piano iniziale con le persone ipotizzate in `dimensione_wp.csv`. I WP di gestione sono l'eccezione: durano per costruzione quanto l'iterazione che gestiscono.
+- **Eccezione dopo il livellamento (aggiunta l'1/12):**
+  - **Cosa succede:** nella baseline di Giorgio 10 dei 22 WP dettagliati non di gestione durano 11–15 giorni lavorativi. Le ore non cambiano, ma sono distribuite su più giorni con una quota giornaliera più bassa. Sarebbero "iniziati" a due status meeting di fila, cosa che la regola del reporting period vieta. Il WP 1.1.2 (requisiti e misura, il Task 1) dura 13 giorni ma è già completato, quindi non conta.
+  - **La 8/80 resta rispettata:** nessuno lavora più di 76 h su uno di questi WP.
+  - **Ogni WP che lavora con più persone ha comunque un solo responsabile.** I ruoli per WP restano al massimo due, ma dopo il livellamento le persone possono essere fino a 6, quindi va detto chi risponde del WP.
+  - **Alternative:** dividerli ora in due WP ciascuno (10 WP in più, dipendenze e livellamento da rifare), oppure tenerli e dare a ognuno un punto di controllo al primo status meeting.
+  - **Scelta:** il punto di controllo. Dividerli adesso, per lavoro che parte tra due mesi, è dettaglio troppo presto (peccato 7, 08/108). La regola serve a non avere un WP "iniziato" senza sapere a che punto è (08/40), e il punto di controllo risponde a questo. Se un WP lo manca, si divide a quella riunione (rolling wave).
+
+  | WP | Durata iniziale → baseline | Persone | Max h a persona | Punto di controllo al primo status meeting |
+  |---|---|---|---|---|
+  | 1.1.1 Operational concept | 9 → 12 | 4 | 54 | prima bozza di obiettivi e utenti mandata al direttivo |
+  | 1.1.6 Environment and CM scoping | 8 → 12 | 1 | 64 | strumenti e regole di branching scelti |
+  | 2.1.2 Development environment | 7 → 15 | 5 | 51 | repository e pipeline di build funzionanti |
+  | 2.1.3 Requirements baseline A | 5 → 13 | 6 | 30 | metà dei processi elementari del modulo scritti come use case |
+  | 2.1.4 Requirements baseline B | 5 → 14 | 4 | 31 | come sopra |
+  | 2.1.5 Requirements baseline C | 7 → 15 | 6 | 33 | come sopra |
+  | 2.1.6 Requirements baseline D | 6 → 15 | 5 | 34 | come sopra |
+  | 2.1.9 Front-end framework evaluation | 7 → 13 | 5 | 43 | candidati e criteri di valutazione scelti |
+  | 2.1.15 Payment provider spike | 5 → 11 | 3 | 16 | account sandbox e chiavi funzionanti |
+  | 2.1.16 Data model | 9 → 13 | 3 | 76 | metà dei file logici modellati |
 - **Dove compare:** slide 5, report slide 5.
 
 ### A6 – Optional blocks in the WBS
@@ -152,15 +171,17 @@ Gli effort dei WP citati qui sono **indicativi**: dividono la matrice top-down d
 - **Scelta:**
   - **Campi in slide:** ID, nome, deliverable, criterio di completamento, effort (PM), durata (giorni lavorativi), predecessori con tipo e lag, risorse (ruolo e %). La descrizione di 1–3 frasi va nel report e in `wbs.csv`.
   - **Marcature a colore:** blocco opzionale e pacchetto di pianificazione.
-  - **Posizione: appendice**, 6 slide "Appendix, task descriptions" (63 righe: 55 WP e 8 milestone, 10–11 righe per slide, corpo 10 pt). Con 13–14 righe a slide la tabella arrivava al piè di pagina. La generazione: `python comune/controlli.py --genera-descrizioni`.
+  - **Posizione: appendice del report.** Così ha deciso il gruppo il 30/11. La tabella (63 righe: 55 WP e 8 milestone) si genera con `python comune/controlli.py --genera-descrizioni` e va nel .docx in `report/appendice_descrizioni.md`, divisa negli stessi 6 gruppi di prima, ognuno con il suo paragrafo. Nel deck la slide 4 rimanda all'appendice del report.
+  - **Prima scelta, superata:** 6 slide di appendice nel deck, 10–11 righe per slide.
 - **Motivazione:**
   - Durata, risorse e relazioni con gli altri task sono le caratteristiche di ogni task che la lezione chiede al piano operativo (08/9).
   - Il deliverable e il criterio servono al monitoraggio, l'effort alla stima bottom-up, le risorse alla definizione del team (08/31).
   - In 8 colonne la descrizione renderebbe la tabella illeggibile, e nel report c'è spazio.
   - L'appendice, perché il README fissa il limite dell'opzione 1 a 30–40 WP e noi ne abbiamo 55. Il numero non dipende da troppo dettaglio. Il minimo dei WP dettagliati lo fissa il reporting period (22 WP non di gestione, A8), e i pacchetti sono già al livello più grosso utile (un modulo per iterazione).
-  - Il deck resta autonomo: l'appendice è dentro il deck.
-- **Effetto sui numeri:** 6 slide di appendice oltre alle 16 del deck.
-- **Dove compare:** slide A1–A6 dell'appendice, un paragrafo del report per ognuna.
+  - Nel report c'è spazio per tutte le righe senza scendere sotto un corpo leggibile, e il deck resta di 16 slide.
+  - Durata e risorse vengono dalla baseline dopo il livellamento (`piano_livellato.csv` e `assegnazioni.csv` di Giorgio), non dal piano iniziale.
+- **Effetto sui numeri:** nessuna slide di appendice nel deck. Il report ha un'appendice di 6 tabelle.
+- **Dove compare:** slide 4 (rimando), report slide 4 e appendice del report.
 
 ### A8 – Reporting period (K7)
 - **Contesto:** l'intervallo tra due status meeting fissa la durata massima dei WP (regola del reporting period, 08/40) e i punti di controllo per il Task 4. Lo status meeting serve a valutare l'avanzamento e a trovare problemi (lezione 10).

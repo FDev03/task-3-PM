@@ -234,14 +234,14 @@ def table(slide, x, y, widths, rows, size=12, header_size=None, row_h=0.3, fills
 
 
 # ============================ SLIDE 1: overview ==============================
-s = new_slide("The plan delivers the platform in 17.7 months with 55 work packages")
+s = new_slide("The plan delivers the platform in 17 months with 55 work packages")
 label(s, 0.5, 1.30, 12.333, "The six steps of Task 3 and what each one produces")
 steps = [("1  WBS", "55 work packages and 8 milestones in 4 phases"),
-         ("2  Dependencies", "[[B: number]] precedence constraints"),
+         ("2  Dependencies", "110 precedence constraints"),
          ("3  Estimates", "82.9 PM in 12,601 hours of work"),
-         ("4  Schedule", "critical path of [[B: days]] working days"),
-         ("5  Resources", "peak of [[C: people]] people after leveling"),
-         ("6  Budget", "BAC of [[C: euro]]")]
+         ("4  Schedule", "critical path of 314 working days"),
+         ("5  Resources", "7 people, no overload after leveling, 340 days"),
+         ("6  Budget", "BAC of €418,770")]
 for i, (h, d) in enumerate(steps):
     x = 0.5 + i * 2.088
     box(s, x, 1.65, 1.89, 0.48, DK, shape=MSO_SHAPE.ROUNDED_RECTANGLE, adj=0.16667)
@@ -250,19 +250,19 @@ for i, (h, d) in enumerate(steps):
     if i < 5:
         line(s, x + 1.9, 1.89, x + 2.08, 1.89, color=LGREY, width=1, arrow=True)
 label(s, 0.5, 2.85, 12.333, "Phases of the plan, their effort and the milestone that closes each one")
-rows = [["Phase", "Iterations", "Effort", "Months", "Closing milestone", "Planned date"],
-        ["Inception (objectives, requirements, estimate and plan)", "I1", "4.2 PM", "1.8", "LCO, life cycle objectives agreed", "22 Mar 2027"],
-        ["Elaboration (requirements baseline and architecture)", "E1, E2", "16.9 PM", "5.3", "LCA, life cycle architecture approved", "2 Sep 2027"],
-        ["Construction (modules built in three increments)", "C1, C2, C3", "53.4 PM", "8.8", "IOC, initial operational capability", "24 May 2028"],
-        ["Transition (installation, pilot and training)", "T1, T2", "8.4 PM", "1.8", "PRR, product release review", "13 Jul 2028"],
-        ["Whole plan, one release", "8", "82.9 PM", "17.7", "Season starts", "1 Sep 2028"]]
-table(s, 0.5, 3.15, [4.45, 1.25, 1.05, 0.85, 3.25, 1.483], rows, size=12, row_h=0.3,
+rows = [["Phase", "Iterations", "Effort", "Working days", "Closing milestone", "Baseline date"],
+        ["Inception (objectives, requirements, estimate and plan)", "I1", "4.2 PM", "38", "LCO, life cycle objectives agreed", "24 Mar 2027"],
+        ["Elaboration (requirements baseline and architecture)", "E1, E2", "16.9 PM", "83", "LCA, life cycle architecture approved", "21 Jul 2027"],
+        ["Construction (modules built in three increments)", "C1, C2, C3", "53.4 PM", "179", "IOC, initial operational capability", "26 Apr 2028"],
+        ["Transition (installation, pilot and training)", "T1, T2", "8.4 PM", "40", "PRR, product release review", "23 Jun 2028"],
+        ["Whole plan, one release", "8", "82.9 PM", "340", "Season starts", "1 Sep 2028"]]
+table(s, 0.5, 3.15, [4.3, 1.2, 1.0, 1.25, 3.15, 1.433], rows, size=12, row_h=0.3,
       fills={5: PEACH}, align_right=(2, 3, 5), styles={(5, c): {"bold": True} for c in range(6)})
 text(s, 0.5, 5.05, 12.333, 0.45,
-     "Work starts on 1 February 2027, 19 months before the season. Task 1 and Task 2 already belong to Inception, so all four phases are planned. The dates come from the working calendar and are confirmed by the baseline after leveling.",
+     "Work starts on 1 February 2027, 19 months before the season. Task 1 and Task 2 already belong to Inception, so all four phases are planned. Days and dates are those of the baseline, after leveling: 340 working days, 17.0 months against the 17.7 of Task 2.",
      size=12, color=GREY)
 keybox(s, 5.68, 0.82, "Key result.",
-       "The single release reaches PRR on [[C: date]], [[C: margin]] working days before the season, and August stays free as extra margin.",
+       "The single release reaches PRR on 23 June 2028, 39 working days before the season. That margin is not spare time: it is left to the risk plan of Task 4.",
        fill=PEACH)
 
 # ============================ SLIDE 2: A1 ====================================
@@ -289,8 +289,8 @@ for i, (h, b) in enumerate(cards):
 d0, d1 = date(2027, 2, 1), date(2028, 9, 1)
 X0, X1, YL = 1.0, 12.3, 5.12
 line(s, X0, YL, X1, YL, color=LT, width=2)
-pts = [("Start", date(2027, 2, 1)), ("LCO", date(2027, 3, 22)), ("LCA", date(2027, 9, 2)),
-       ("IOC", date(2028, 5, 24)), ("PRR", date(2028, 7, 13)), ("Season", date(2028, 9, 1))]
+pts = [("Start", date(2027, 2, 1)), ("LCO", date(2027, 3, 24)), ("LCA", date(2027, 7, 21)),
+       ("IOC", date(2028, 4, 26)), ("PRR", date(2028, 6, 23)), ("Season", date(2028, 9, 1))]
 for nm, d in pts:
     x = X0 + (X1 - X0) * (d - d0).days / (d1 - d0).days
     col = OR if nm == "Season" else DK
@@ -368,6 +368,14 @@ leaves = {
 }
 MARK = {MG: MID, TECH: BORDER, "booking": OR, "news": NEWS}
 xs = {c: 0.5 + i * (W8 + 0.06) for i, c in enumerate(cols)}
+box(s, 8.85, 1.2, 3.983, 0.52, PEACH, line=OR, shape=MSO_SHAPE.ROUNDED_RECTANGLE, adj=0.12)
+text(s, 8.97, 1.22, 3.76, 0.48, [[("Task descriptions: report, appendix", {"bold": True, "color": OR, "size": 12})],
+     [("All 55 packages and 8 milestones. Decision [[DEC-A7]]", {"color": TXT, "size": 10})]],
+     align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+box(s, 0.5, 1.2, 3.983, 0.52, PEACH, line=OR, shape=MSO_SHAPE.ROUNDED_RECTANGLE, adj=0.12)
+text(s, 0.62, 1.22, 3.76, 0.48, [[("Each package: deliverable, criterion,", {"color": TXT, "size": 10.5})],
+     [("effort, duration, predecessors, resources", {"color": TXT, "size": 10.5})]],
+     align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
 # radice
 box(s, 4.67, 1.28, 4.0, 0.36, DK, shape=MSO_SHAPE.ROUNDED_RECTANGLE, adj=0.16667)
 text(s, 4.67, 1.28, 4.0, 0.36, "Multi-sport association platform, 82.9 PM", size=12, color=WHITE,
@@ -455,11 +463,11 @@ rows = [["Status meeting", "Meetings", "Hours", "Share of management", "Longest 
         ["Every month", "18", "83", "6%", "20 days", "22"]]
 table(s, 0.5, 3.24, [1.5, 0.9, 0.75, 1.3, 1.15, 1.1], rows, size=11.5, header_size=10.5, row_h=0.33,
       fills={2: PEACH}, align_right=(1, 2, 3, 4, 5), styles={(2, c): {"bold": True} for c in range(6)})
-text(s, 0.5, 4.62, 6.7, 0.75,
+text(s, 0.5, 4.62, 6.7, 0.6,
      "Each meeting lasts one hour with the 4.7 people of the average team. The detailed packages exclude management. With monthly meetings a late package could stay unnoticed for four weeks.",
      size=11, color=GREY)
 label(s, 7.6, 1.30, 5.23, "When each part of the plan is detailed")
-flow = [("Now", "Inception and E1", DK, WHITE, "24 work packages from 8 to 135 hours, none longer than 10 working days", TXT, False),
+flow = [("Now", "Inception and E1", DK, WHITE, "24 work packages from 8 to 135 hours, at most 10 working days in the initial plan", TXT, False),
         ("End of E1", "E2", MID, WHITE, "Detailed once the front-end framework is chosen", TXT, False),
         ("LCA", "Construction", OR, WHITE, "Detailed with the architecture and the Post-Architecture re-estimate", OR, True),
         ("IOC", "Transition", LT, TXT, "Detailed once the beta release is known", TXT, False)]
@@ -471,59 +479,12 @@ for i, (when, what, f, tc, expl, ec, eb) in enumerate(flow):
     text(s, 9.72, y, 3.11, 0.72, expl, size=11.5, color=ec, bold=eb, anchor=MSO_ANCHOR.MIDDLE)
     if i < 3:
         line(s, 8.575, y + 0.73, 8.575, y + 0.94, color=LGREY, arrow=True)
-keybox(s, 5.55, 0.95, "Decisions [[DEC-A5]] and [[DEC-A8]].",
-       "We hold status meetings every two weeks, so a one-person package lasts at most 10 days × 7.6 hours = 76 hours, within the 80 of the 8/80 rule. A planning package never runs as it is. Until we detail it, it carries estimate, resources and budget. In Construction we measure progress as the share of Task 1 processes completed.")
-
-# ============================ APPENDICE ======================================
-with open(WBS, encoding="utf-8") as f:
-    opz = {r["wbs_id"]: r["opzionale"] for r in csv.DictReader(f)}
-with open(DESCR, encoding="utf-8") as f:
-    descr = list(csv.DictReader(f))
-idx = {r["wbs_id"]: i for i, r in enumerate(descr)}
-app = [("1.1.1", "2.1.2", "Inception agrees the objectives and E1 sets up the environment",
-        "Iteration I1 and the start of E1, planned in detail"),
-       ("2.1.3", "2.1.13", "E1 baselines the requirements and chooses the front-end framework",
-        "Iteration E1, planned in detail"),
-       ("2.1.14", "2.2.6", "E1 tests the provider interfaces and E2 builds the architecture",
-        "End of E1 in detail and start of E2 as planning packages"),
-       ("2.2.7", "3.2.3", "LCA approves the architecture and C1 builds the base modules",
-        "End of E2, iteration C1 and start of C2, planning packages"),
-       ("3.2.4", "3.3.9", "C2 and C3 complete the modules and keep the optional blocks apart",
-        "End of C2 and iteration C3, planning packages"),
-       ("4.1.1", "4.2.5", "The Transition installs the product, runs the pilot and releases it",
-        "Iterations T1 and T2, planning packages")]
-NAPP = len(app)
-for n, (a, b, title, ttl) in enumerate(app, 1):
-    s = new_slide(title)
-    text(s, 0.5, 0.06, 5.0, 0.28, [[("Appendix", {"bold": True, "color": OR}),
-                                    (f"   task descriptions {n} of {NAPP}", {"color": LGREY})]], size=11,
-         anchor=MSO_ANCHOR.MIDDLE)
-    sel = descr[idx[a]: idx[b] + 1]
-    label(s, 0.5, 1.22, 8.5, ttl)
-    presenti = {opz[r["wbs_id"]] for r in sel}
-    if presenti - {"core"}:
-        x = 9.2
-        for col, t in [(c, t) for k, c, t in (("booking", OR, "Booking block"), ("news", NEWS, "News and sponsors block")) if k in presenti]:
-            box(s, x, 1.31, 0.12, 0.12, col)
-            text(s, x + 0.18, 1.22, tw(t, 10) + 0.1, 0.3, t, size=10, color=GREY,
-                 anchor=MSO_ANCHOR.MIDDLE)
-            x += tw(t, 10) + 0.5
-    rows = [["ID", "Work package", "Deliverable", "Completion criterion", "Effort PM", "Days",
-             "Predecessors", "Resources"]]
-    styles = {}
-    for k, r in enumerate(sel, 1):
-        ms = r["effort_pm"] == "0" and r["durata_gg"] == "0"
-        rows.append([r["wbs_id"], r["nome"], r["deliverable"], r["criterio_completamento"],
-                     r["effort_pm"], r["durata_gg"], r["predecessori"], r["risorse"]])
-        o = opz[r["wbs_id"]]
-        if o != "core":
-            styles[(k, 0)] = {"fill": OR if o == "booking" else NEWS, "bold": True,
-                              "color": WHITE if o == "booking" else TXT}
-        if ms:
-            for c in range(1, 8):
-                styles[(k, c)] = {"italic": True}
-    table(s, 0.5, 1.55, [0.66, 2.4, 3.15, 2.55, 0.62, 0.55, 1.25, 1.153], rows, size=10, row_h=0.36,
-          align_right=(4, 5), styles=styles, mt=0.02)
+box(s, 0.5, 5.33, 12.333, 0.62, PEACH)
+text(s, 0.7, 5.36, 11.93, 0.56, [[("After leveling. ", {"bold": True, "color": OR}),
+     ("10 detailed packages last 11 to 15 working days, because leveling spreads their hours over more days at a lower daily share. Nobody works more than 76 hours on any of them, so the 8/80 limit holds. Each one gets a checkpoint at the first status meeting, such as half of a module's processes written as use cases, and is split if it is late.", {})]],
+     size=11.5, anchor=MSO_ANCHOR.MIDDLE)
+keybox(s, 6.05, 0.85, "Decisions [[DEC-A5]] and [[DEC-A8]].",
+       "We hold status meetings every two weeks, so a one-person package lasts at most 10 days × 7.6 hours = 76 hours, within the 80 of the 8/80 rule. A planning package is detailed before it runs, and until then it carries estimate, resources and budget.")
 
 prs.save(OUT)
 print("salvato", OUT, len(prs.slides), "slide")

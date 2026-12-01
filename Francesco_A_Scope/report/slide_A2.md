@@ -1,3 +1,0 @@
-# Slide A2. E1 baselines the requirements and chooses the front-end framework
-
-E1 turns the Task 1 processes of each module into use cases with acceptance criteria. There is one WP per module, so each module has one analyst responsible and a size that fits within two weeks, and the tester writes the acceptance criteria. In parallel, the team evaluates the front-end frameworks. The choice is a milestone. The review of platform volatility promised in Task 2 starts from it. The request for the booking service credentials takes one day of work, but the provider's reply takes longer. So we send it early, and the arrival of the credentials is a milestone, as an acquisition from a third party.
