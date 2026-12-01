@@ -23,8 +23,8 @@ Una parte è **finita**, cioè pronta per essere unita alle altre senza modifich
 
 ## 2. Regole del deck
 
-- In inglese, circa 16 slide (massimo 17), più le eventuali slide di appendice con le descrizioni dei task (decisione aperta, vedi `README.md`).
-- **Autonomo:** nessun rimando a Word, Excel o file esterni.
+- In inglese, circa 16 slide (massimo 17). Le descrizioni dei task stanno nell'appendice del report, non nel deck (decisione del gruppo del 30/11).
+- **Autonomo:** nessun rimando a Word, Excel o file esterni, tranne il rimando della slide 4 all'appendice del report con le descrizioni dei task.
 - **Titolo esplicativo:** dice il messaggio della slide, non l'argomento ("The critical path runs through Construction", non "Critical path"). Senza punto e virgola.
 - **Ogni tabella ha un titolo** che dice cosa mostra.
 - **Concetti delle slide del prof:** si usano, non si citano. Niente numeri di slide nel deck. I riferimenti come "08/40" in questa repo sono solo per noi.

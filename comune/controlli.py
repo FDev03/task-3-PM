@@ -265,6 +265,12 @@ def genera_descrizioni(wbs, stime, dip, ass):
         err("--genera-descrizioni: manca wbs.csv")
         return
     st = {r["wbs_id"]: r for r in (stime or [])}
+    # Dopo il livellamento la durata da mostrare e' quella della baseline (piano_livellato.csv di Giorgio)
+    liv = ROOT / "Giorgio_C_Risorse_e_costi/dati/piano_livellato.csv"
+    dur_base = {}
+    if liv.exists():
+        with liv.open(encoding="utf-8") as f:
+            dur_base = {r["wbs_id"]: r["duration_days"] for r in csv.DictReader(f) if r["type"] == "wp"}
     pred = defaultdict(list)
     for r in dip or []:
         lag = r["lag_gg"] or "0"
@@ -287,7 +293,7 @@ def genera_descrizioni(wbs, stime, dip, ass):
                 "wbs_id": r["wbs_id"], "nome": r["nome"], "deliverable": r["deliverable"],
                 "criterio_completamento": r["criterio_completamento"],
                 "effort_pm": f"{float(e) / ORE_PM:.1f}" if e else ("0" if r["tipo"] == "milestone" else "[[B]]"),
-                "durata_gg": s.get("durata_gg", "0" if r["tipo"] == "milestone" else "[[B]]"),
+                "durata_gg": dur_base.get(r["wbs_id"]) or s.get("durata_gg", "0" if r["tipo"] == "milestone" else "[[B]]"),
                 "predecessori": ", ".join(pred.get(r["wbs_id"], [])) or ("-" if dip else "[[B]]"),
                 "risorse": ", ".join(ris.get(r["wbs_id"], [])) or ("-" if r["tipo"] == "milestone" else "[[C]]"),
                 "descrizione": r["descrizione"],
