@@ -496,11 +496,17 @@ keybox(s, 5.68, 1.27, "Decisions [[DEC-C5]] and [[DEC-C6]].",
 
 # ============================ SLIDE 14: baseline ==============================
 s = new_slide("The baseline reaches PRR on 23 June 2028, 39 days before the season")
-box(s, 0.5, 1.3, 7.35, 4.15, PALE, line=BORDER)
-text(s, 0.7, 1.4, 6.95, 3.95,
-     [[("[[Gantt of the baseline from ProjectLibre]]", {"bold": True, "color": OR})],
-      "Phases, iterations and milestones, critical path in red. One zoom on an iteration of Construction if it fits."],
-     size=12, color=GREY, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, space_after=6)
+label(s, 0.5, 1.30, 7.35, "The baseline in the planning tool: Construction by work package, other phases closed")
+import os as _os
+_img = _os.path.join(_os.path.dirname(DATI.rstrip("/")), "figure", "gantt_baseline_projectlibre.png")
+from PIL import Image as _Im
+_iw, _ih = _Im.open(_img).size
+pic = s.shapes.add_picture(_img, Inches(0.5), Inches(1.6), width=Inches(7.35))
+pic.line.color.rgb = rgb(BORDER)
+pic.line.width = Pt(0.75)
+text(s, 0.5, 1.6 + 7.35 * _ih / _iw + 0.02, 7.35, 0.25,
+     "Exported from ProjectLibre, an open-source alternative to MS Project. Red: critical work packages. Diamonds: milestones.",
+     size=10, color=GREY)
 label(s, 8.15, 1.30, 4.68, "What changed after resource allocation")
 rows = [["", "Initial plan", "Baseline"],
         ["Duration", "314 days", "340 days"],
@@ -524,10 +530,10 @@ for m in mil:
     rows.append([short[m["wbs_id"]], dmy(m["initial_date"]), dmy(m["leveled_date"]), m["difference_days"]])
 table(s, 8.15, 3.57, [1.6, 1.12, 1.12, 0.84], rows, size=10.5, header_size=10.5, row_h=0.205,
       align_right=(3,), styles={(r, 0): {"bold": True} for r in (1, 4, 7, 8)}, mt=0.01)
-keybox(s, 5.68, 1.27, "Decision [[DEC-C5]].",
+keybox(s, 5.9, 1.05, "Decision [[DEC-C5]].",
        "This plan is the baseline for measuring progress and cost. The Task 2 start date holds, and the 39 days before the season go to the risk plan of Task 4. "
        "Elaboration and Construction take 92% of the COCOMO II nominal schedule, which rounds to a Nominal SCED, so the Task 2 effort holds. "
-       "After leveling the critical path also depends on people: late in Construction and in Transition the management packages show as critical, because they last as long as their iteration.")
+       "In the tool almost every Construction package is critical: after leveling the people fix the dates as much as the dependencies, so no package can slip without pushing another.")
 
 # ============================ SLIDE 15: budget ================================
 s = new_slide("The budget at completion is €418,770, 99% of it for the team")
