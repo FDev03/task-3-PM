@@ -19,8 +19,9 @@ ROOT = Path(__file__).resolve().parents[2]
 B = ROOT / "Marco_B_Time"
 OUT = B / "slide" / "img"
 VERDE, VERDE_MED, VERDE_CH, ARANCIO, GRIGIO = "#12372A", "#4E7D63", "#B9CFC3", "#C55A11", "#595959"
-IT = [("1.1", "I1 Inception"), ("2.1", "E1"), ("2.2", "E2"), ("3.1", "C1  A + B"),
-      ("3.2", "C2  C + E"), ("3.3", "C3  D + F"), ("4.1", "T1"), ("4.2", "T2")]
+IT = [("1.1", "Inception (I1)"), ("2.1", "Elaboration 1 (E1)"), ("2.2", "Elaboration 2 (E2)"),
+      ("3.1", "Construction 1 (C1)\naccess, members"), ("3.2", "Construction 2 (C2)\nteams, fees"),
+      ("3.3", "Construction 3 (C3)\nfacilities, portal"), ("4.1", "Transition 1 (T1)"), ("4.2", "Transition 2 (T2)")]
 MS = {"1.1.9": "LCO", "2.2.9": "LCA", "3.1.5": "Alpha 1", "3.2.5": "Alpha 2", "3.3.9": "IOC", "4.2.5": "PRR"}
 
 
@@ -50,7 +51,7 @@ def gantt():
         xb = m(int(bas[i]["EF"]))
         ax.plot(xb, -0.75, marker="D", color=VERDE, markersize=4.5, clip_on=False)
     ax.set_yticks(range(len(IT)))
-    ax.set_yticklabels([n for _, n in reversed(IT)], fontsize=7)
+    ax.set_yticklabels([n for _, n in reversed(IT)], fontsize=7, linespacing=1.0)
     ax.set_ylim(-1.0, 8.0)
     ax.set_xlim(0, 18)
     ax.set_xticks(range(0, 19, 2))
