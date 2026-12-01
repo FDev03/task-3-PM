@@ -1,0 +1,9 @@
+wbs_id,name,initial_workday,initial_date,leveled_workday,leveled_date,difference_days
+1.1.9,LCO - Life Cycle Objectives,34,2027-03-18,38,2027-03-24,4
+2.1.10,Front-end framework chosen,41,2027-03-30,55,2027-04-19,14
+2.1.13,Booking API test credentials received,45,2027-04-05,57,2027-04-21,12
+2.2.9,LCA - Life Cycle Architecture,103,2027-06-25,121,2027-07-21,18
+3.1.5,Alpha 1 release,162,2027-09-30,175,2027-10-19,13
+3.2.5,Alpha 2 release,222,2028-01-04,233,2028-01-20,11
+3.3.9,IOC - Initial Operational Capability,276,2028-03-21,300,2028-04-26,24
+4.2.5,PRR - Product Release Review,314,2028-05-17,340,2028-06-23,26

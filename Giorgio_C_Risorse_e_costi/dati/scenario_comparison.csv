@@ -1,0 +1,7 @@
+scenario,days,months,start,finish,overload_h,status
+Task 2 nominal,354,17.7,2027-02-01,2028-07-13,,estimation
+Part B / uniform K3 initial,314,15.7,2027-02-01,2028-05-17,2419.33,not feasible
+D5.3 Base (historical),471,23.55,2027-02-01,2029-01-18,0,misses season
+D6 flexible selected,340,17.0,2027-02-01,2028-06-23,0,A
+D6 stricter primary shares,364,18.2,2027-02-01,2028-07-27,0,"sensitivity, not selected"
+D6 early start (not proposed for approval),340,17.0,2026-10-20,2028-03-20,0,calendar-only counterfactual

@@ -1,0 +1,89 @@
+wbs_id,id_ruolo,unita_pct,ore,inizio,fine,livellato,persone
+1.1.1,PM,59,54.1,2027-02-01,2027-02-16,durata estesa; non uniforme,PM01
+1.1.1,ARC,74,67.6,2027-02-01,2027-02-16,durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV02
+1.1.2,ARC,123,121.7,2027-02-04,2027-02-22,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+1.1.3,ARC,90,61.7,2027-02-10,2027-02-22,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01
+1.1.3,DEV,88,60.0,2027-02-10,2027-02-22,durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01+DEV02+DEV03
+1.1.4,DEV,96,51.3,2027-02-12,2027-02-22,ritardo; divisione; non uniforme,DEV01+DEV02
+1.1.5,PM,62,23.5,2027-02-23,2027-03-01,durata estesa,PM01
+1.1.5,ARC,73,27.8,2027-02-23,2027-03-01,durata estesa; divisione; riassegnazione,ARC02+DEV01
+1.1.6,DEV,70,64.1,2027-03-02,2027-03-17,ritardo; durata estesa,DEV03
+1.1.7,PM,65,64.1,2027-03-02,2027-03-18,durata estesa; non uniforme,PM01
+1.1.8,PM,54,16.5,2027-03-19,2027-03-24,durata estesa,PM01
+1.1.8,ARC,93,28.4,2027-03-19,2027-03-24,durata estesa,ARC01
+2.1.1,PM,41,102.5,2027-03-25,2027-05-11,durata estesa; non uniforme,PM01
+2.1.11,PM,46,7.0,2027-04-20,2027-04-21,ritardo; durata estesa,PM01
+2.1.11,ARC,59,9.0,2027-04-20,2027-04-21,ritardo; durata estesa; divisione; riassegnazione,ARC01+ARC02+DEV02
+2.1.12,ARC,18,8.0,2027-03-25,2027-04-02,durata estesa; divisione; non uniforme,ARC01+ARC02
+2.1.14,DEV,78,41.6,2027-04-22,2027-04-30,ritardo; durata estesa,DEV01
+2.1.15,DEV,50,41.6,2027-04-16,2027-04-30,durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV03
+2.1.16,ARC,68,67.0,2027-04-16,2027-05-04,durata estesa; divisione; non uniforme,ARC01+ARC02
+2.1.16,DEV,68,67.5,2027-04-16,2027-05-04,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02
+2.1.17,ARC,99,68.0,2027-04-22,2027-05-04,divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV03
+2.1.17,DEV,97,66.5,2027-04-22,2027-05-04,divisione; riassegnazione; non uniforme,ARC02+DEV02
+2.1.18,ARC,86,32.7,2027-05-05,2027-05-11,nessuno,ARC01
+2.1.18,TST,95,36.0,2027-05-05,2027-05-11,nessuno,TST01
+2.1.2,DEV,90,102.5,2027-03-25,2027-04-15,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+2.1.3,ARC,37,36.4,2027-03-30,2027-04-13,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02
+2.1.3,TST,34,33.3,2027-03-25,2027-04-13,durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV02+DEV03+TST01
+2.1.4,ARC,40,42.3,2027-03-25,2027-04-14,durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV03
+2.1.4,TST,36,38.7,2027-03-30,2027-04-13,durata estesa; divisione; riassegnazione; non uniforme,DEV03+TST01
+2.1.5,ARC,47,53.1,2027-03-25,2027-04-15,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02
+2.1.5,TST,50,57.1,2027-03-25,2027-04-15,durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV03+TST01
+2.1.6,ARC,39,43.9,2027-03-25,2027-04-14,durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01+DEV03
+2.1.6,TST,35,39.9,2027-03-25,2027-04-15,durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV02+DEV03+TST01
+2.1.7,ARC,92,28.0,2027-03-30,2027-04-02,ritardo; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV03
+2.1.7,TST,90,27.5,2027-03-30,2027-04-02,ritardo; divisione; riassegnazione; non uniforme,DEV02+TST01
+2.1.8,ARC,69,31.5,2027-03-30,2027-04-06,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01
+2.1.8,TST,65,29.7,2027-03-30,2027-04-06,ritardo; durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV02+TST01
+2.1.9,ARC,53,52.6,2027-04-01,2027-04-19,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV03
+2.1.9,DEV,56,55.0,2027-04-01,2027-04-14,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01+DEV02
+2.2.1,PM,27,102.5,2027-05-12,2027-07-21,durata estesa; non uniforme,PM01
+2.2.2,DEV,96,102.5,2027-05-12,2027-05-31,durata estesa; divisione; non uniforme,DEV01+DEV02
+2.2.3,ARC,95,180.0,2027-05-12,2027-06-16,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02+DEV03
+2.2.3,DEV,188,358.0,2027-05-12,2027-06-16,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+2.2.4,DEV,164,249.9,2027-05-19,2027-06-16,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+2.2.5,DEV,83,63.3,2027-06-17,2027-06-30,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01
+2.2.5,TST,97,74.0,2027-06-17,2027-06-30,durata estesa; divisione; riassegnazione; non uniforme,DEV01+TST01
+2.2.6,PM,56,17.0,2027-07-01,2027-07-06,durata estesa,PM01
+2.2.6,ARC,57,17.3,2027-07-01,2027-07-06,durata estesa; divisione; riassegnazione,ARC01+DEV01
+2.2.7,ARC,42,38.0,2027-06-21,2027-07-06,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01
+2.2.7,DEV,43,38.9,2027-06-21,2027-07-06,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02+DEV03
+2.2.8,PM,56,47.0,2027-07-07,2027-07-21,durata estesa,PM01
+2.2.8,ARC,66,55.5,2027-07-07,2027-07-21,durata estesa,ARC01
+3.1.1,PM,57,231.9,2027-07-22,2027-10-19,durata ridotta; non uniforme,PM01
+3.1.2,ARC,55,142.2,2027-07-29,2027-09-21,durata ridotta; divisione; riassegnazione; non uniforme,ARC02+DEV03
+3.1.2,DEV,220,568.7,2027-07-22,2027-09-21,durata ridotta; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+3.1.3,ARC,46,165.2,2027-07-29,2027-10-12,ritardo; durata ridotta; divisione; riassegnazione; non uniforme,ARC01+DEV03
+3.1.3,DEV,185,661.0,2027-07-26,2027-10-12,ritardo; durata ridotta; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+3.1.4,DEV,104,385.6,2027-09-22,2027-10-19,durata ridotta; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV02
+3.1.4,TST,104,385.7,2027-07-29,2027-10-19,durata ridotta; divisione; riassegnazione; non uniforme,DEV03+TST01
+3.2.1,PM,53,231.9,2027-10-20,2028-01-20,durata ridotta; non uniforme,PM01
+3.2.2,ARC,56,224.8,2027-11-22,2028-01-13,durata estesa; non uniforme,ARC01
+3.2.2,DEV,223,899.2,2027-10-20,2028-01-13,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02
+3.2.3,ARC,68,113.4,2027-10-20,2027-11-19,durata ridotta; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV03
+3.2.3,DEV,271,453.4,2027-10-20,2027-11-19,durata ridotta; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+3.2.4,DEV,104,417.4,2027-10-27,2028-01-20,durata ridotta; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+3.2.4,TST,104,417.5,2027-10-27,2028-01-20,durata ridotta; divisione; riassegnazione; non uniforme,DEV02+DEV03+TST01
+3.3.1,PM,46,231.9,2028-01-21,2028-04-26,durata estesa; non uniforme,PM01
+3.3.2,ARC,32,146.0,2028-01-28,2028-04-13,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02+DEV03
+3.3.2,DEV,128,584.1,2028-01-21,2028-04-13,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02+DEV03
+3.3.3,DEV,97,124.9,2028-02-14,2028-03-07,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV03
+3.3.4,ARC,22,46.1,2028-01-21,2028-01-28,durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV03
+3.3.4,DEV,90,184.5,2028-01-21,2028-02-28,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV02+DEV03
+3.3.5,ARC,33,78.8,2028-02-14,2028-03-10,durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV02+DEV03
+3.3.5,DEV,134,315.1,2028-01-28,2028-03-07,durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV02+DEV03
+3.3.6,DEV,64,297.4,2028-02-14,2028-04-26,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01+DEV02
+3.3.6,TST,97,450.0,2028-01-31,2028-04-26,ritardo; durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV03+TST01
+3.3.7,ARC,48,125.0,2028-03-08,2028-04-26,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01
+3.3.7,DEV,46,118.5,2028-03-13,2028-04-26,ritardo; durata estesa; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV02
+3.3.8,PM,49,115.9,2028-03-13,2028-04-26,ritardo; durata estesa; non uniforme,PM01
+4.1.1,PM,62,89.7,2028-04-27,2028-05-24,durata estesa; non uniforme,PM01
+4.1.2,DEV,211,256.3,2028-04-27,2028-05-19,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01+DEV03
+4.1.3,ARC,61,65.0,2028-05-05,2028-05-19,durata estesa; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV02
+4.1.3,TST,132,140.0,2028-05-05,2028-05-24,durata estesa; divisione; riassegnazione; non uniforme,DEV01+DEV02+TST01
+4.2.1,DEV,277,294.7,2028-05-25,2028-06-14,durata estesa; divisione; riassegnazione; non uniforme,ARC01+DEV01+DEV03
+4.2.2,ARC,98,97.2,2028-06-15,2028-06-23,ritardo; divisione; riassegnazione; non uniforme,ARC01+ARC02+DEV01
+4.2.2,DEV,96,95.0,2028-06-07,2028-06-23,ritardo; divisione; riassegnazione; non uniforme,ARC02+DEV01+DEV02
+4.2.3,TST,96,153.8,2028-05-25,2028-06-23,durata estesa; non uniforme,TST01
+4.2.4,PM,56,89.7,2028-05-25,2028-06-23,durata estesa; non uniforme,PM01

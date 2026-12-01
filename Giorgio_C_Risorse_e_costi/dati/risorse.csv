@@ -1,0 +1,5 @@
+id_ruolo,ruolo,tipo,quantita,disponibilita_pct,costo_ora
+PM,Project Manager,limitata,1,70,32.89473684210526
+ARC,Architect / Analyst,limitata,2,100,32.89473684210526
+DEV,Developer,limitata,3,100,32.89473684210526
+TST,Tester,limitata,1,100,32.89473684210526

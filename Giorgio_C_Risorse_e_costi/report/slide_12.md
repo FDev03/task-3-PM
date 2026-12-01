@@ -1,0 +1,5 @@
+# Slide 12. The initial plan would need 17 people at its peak, against 6.7 available
+
+The first step of resource allocation is to compute the resources that the initial schedule requires and to find where it asks for more than is available. We took the initial plan of 314 working days and spread the hours of each work package evenly over its dates, on the people of its roles. We then counted the load person by person and day by day, not as weekly or phase averages, because an average can hide a day at 200% next to an idle day, and both over-allocation and under-allocation have to be avoided.
+
+The result is an infeasible plan. On the busiest day it needs 17.3 people against 6.7, and over the whole plan it asks for 2,419 hours more than the team can give, in 757 overloaded person-days. Every one of the seven people is overloaded at some point, the developers most of all with 571 hours each. The overload is not a single peak in one month. It appears in every phase: 85 hours in Inception, 603 in Elaboration, 1,610 in Construction and 120 in Transition. One local fix cannot remove it, and the plan needs a leveling method applied to the whole project.

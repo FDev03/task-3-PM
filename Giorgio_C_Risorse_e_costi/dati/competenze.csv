@@ -1,0 +1,16 @@
+id_risorsa,id_ruolo,livello
+PM01,PM,primary
+ARC01,ARC,primary
+ARC01,DEV,secondary
+ARC02,ARC,primary
+ARC02,DEV,secondary
+DEV01,ARC,secondary
+DEV01,DEV,primary
+DEV01,TST,secondary
+DEV02,ARC,secondary
+DEV02,DEV,primary
+DEV02,TST,secondary
+DEV03,ARC,secondary
+DEV03,DEV,primary
+DEV03,TST,secondary
+TST01,TST,primary

@@ -1,0 +1,64 @@
+wbs_id,name,type,start_boundary,finish_boundary,start_workday,finish_workday,start_date,finish_date,duration_days,effort_hours
+1.1.1,Operational concept and stakeholder negotiation,wp,0,12,1,12,2027-02-01,2027-02-16,12,121.7
+1.1.2,Requirements definition and functional size measurement,wp,3,16,4,16,2027-02-04,2027-02-22,13,121.7
+1.1.3,Top-level architecture and provider evaluation,wp,7,16,8,16,2027-02-10,2027-02-22,9,121.7
+1.1.4,Prototype of the main screens,wp,9,16,10,16,2027-02-12,2027-02-22,7,51.3
+1.1.5,Effort estimate and feasibility rationale,wp,16,21,17,21,2027-02-23,2027-03-01,5,51.3
+1.1.6,Environment and configuration management scoping,wp,21,33,22,33,2027-03-02,2027-03-17,12,64.1
+1.1.7,Life cycle plan and risk management plan,wp,21,34,22,34,2027-03-02,2027-03-18,13,64.1
+1.1.8,LCO package and review,wp,34,38,35,38,2027-03-19,2027-03-24,4,44.9
+1.1.9,LCO - Life Cycle Objectives,milestone,38,38,38,38,2027-03-24,2027-03-24,0,0.0
+2.1.1,E1 management and control,wp,38,71,39,71,2027-03-25,2027-05-11,33,102.5
+2.1.10,Front-end framework chosen,milestone,55,55,55,55,2027-04-19,2027-04-19,0,0.0
+2.1.11,Platform volatility review,wp,55,57,56,57,2027-04-20,2027-04-21,2,16.0
+2.1.12,Booking API test credentials request,wp,38,44,39,44,2027-03-25,2027-04-02,6,8.0
+2.1.13,Booking API test credentials received,milestone,57,57,57,57,2027-04-21,2027-04-21,0,0.0
+2.1.14,Booking service API spike,wp,57,64,58,64,2027-04-22,2027-04-30,7,41.6
+2.1.15,Payment provider spike,wp,53,64,54,64,2027-04-16,2027-04-30,11,41.6
+2.1.16,Data model of the logical files,wp,53,66,54,66,2027-04-16,2027-05-04,13,134.5
+2.1.17,Candidate architecture description,wp,57,66,58,66,2027-04-22,2027-05-04,9,134.5
+2.1.18,Inspection of requirements and candidate architecture,wp,66,71,67,71,2027-05-05,2027-05-11,5,68.7
+2.1.2,Development environment installation,wp,38,53,39,53,2027-03-25,2027-04-15,15,102.5
+2.1.3,"Requirements baseline, module A",wp,38,51,39,51,2027-03-25,2027-04-13,13,69.7
+2.1.4,"Requirements baseline, module B",wp,38,52,39,52,2027-03-25,2027-04-14,14,81.0
+2.1.5,"Requirements baseline, module C",wp,38,53,39,53,2027-03-25,2027-04-15,15,110.2
+2.1.6,"Requirements baseline, module D",wp,38,53,39,53,2027-03-25,2027-04-15,15,83.8
+2.1.7,"Requirements baseline, module E",wp,40,44,41,44,2027-03-30,2027-04-02,4,55.5
+2.1.8,"Requirements baseline, module F",wp,40,46,41,46,2027-03-30,2027-04-06,6,61.2
+2.1.9,Front-end framework evaluation,wp,42,55,43,55,2027-04-01,2027-04-19,13,107.6
+2.2.1,E2 management and control,wp,71,121,72,121,2027-05-12,2027-07-21,50,102.5
+2.2.2,E2 environment and configuration management,wp,71,85,72,85,2027-05-12,2027-05-31,14,102.5
+2.2.3,Architecture baseline,wp,71,96,72,96,2027-05-12,2027-06-16,25,538.0
+2.2.4,Critical components: payments and medical certificates,wp,76,96,77,96,2027-05-19,2027-06-16,20,249.9
+2.2.5,Architecture assessment,wp,96,106,97,106,2027-06-17,2027-06-30,10,137.3
+2.2.6,Post-Architecture re-estimate,wp,106,110,107,110,2027-07-01,2027-07-06,4,34.3
+2.2.7,"Deployment plan, LCA version",wp,98,110,99,110,2027-06-21,2027-07-06,12,76.9
+2.2.8,Detailed Construction plan and LCA package,wp,110,121,111,121,2027-07-07,2027-07-21,11,102.5
+2.2.9,LCA - Life Cycle Architecture,milestone,121,121,121,121,2027-07-21,2027-07-21,0,0.0
+3.1.1,C1 management and control,wp,121,175,122,175,2027-07-22,2027-10-19,54,231.9
+3.1.2,Module A Configuration and access,wp,121,155,122,155,2027-07-22,2027-09-21,34,710.9
+3.1.3,Module B Members and certificates,wp,123,170,124,170,2027-07-26,2027-10-12,47,826.2
+3.1.4,"Alpha 1 integration, assessment and release",wp,126,175,127,175,2027-07-29,2027-10-19,49,771.3
+3.1.5,Alpha 1 release,milestone,175,175,175,175,2027-10-19,2027-10-19,0,0.0
+3.2.1,C2 management and control,wp,175,233,176,233,2027-10-20,2028-01-20,58,231.9
+3.2.2,Module C Teams and sports activity,wp,175,228,176,228,2027-10-20,2028-01-13,53,1124.0
+3.2.3,Module E Fees and payments,wp,175,197,176,197,2027-10-20,2027-11-19,22,566.8
+3.2.4,"Alpha 2 integration, assessment and release",wp,180,233,181,233,2027-10-27,2028-01-20,53,834.9
+3.2.5,Alpha 2 release,milestone,233,233,233,233,2028-01-20,2028-01-20,0,0.0
+3.3.1,C3 management and control,wp,233,300,234,300,2028-01-21,2028-04-26,67,231.9
+3.3.2,"Module D Facilities, core",wp,233,293,234,293,2028-01-21,2028-04-13,60,730.1
+3.3.3,Booking service integration,wp,249,266,250,266,2028-02-14,2028-03-07,17,124.9
+3.3.4,"Module F Public portal, core",wp,233,260,234,260,2028-01-21,2028-02-28,27,230.6
+3.3.5,News and sponsors,wp,238,269,239,269,2028-01-28,2028-03-10,31,393.9
+3.3.6,"Beta integration, assessment and release",wp,239,300,240,300,2028-01-31,2028-04-26,61,747.4
+3.3.7,Transition preparation,wp,266,300,267,300,2028-03-08,2028-04-26,34,243.5
+3.3.8,Detailed Transition plan and IOC package,wp,269,300,270,300,2028-03-13,2028-04-26,31,115.9
+3.3.9,IOC - Initial Operational Capability,milestone,300,300,300,300,2028-04-26,2028-04-26,0,0.0
+4.1.1,T1 management and control,wp,300,319,301,319,2028-04-27,2028-05-24,19,89.7
+4.1.2,Production installation and data migration,wp,300,316,301,316,2028-04-27,2028-05-19,16,256.3
+4.1.3,Pilot with the secretariat,wp,305,319,306,319,2028-05-05,2028-05-24,14,205.0
+4.2.1,Corrections from the pilot,wp,319,333,320,333,2028-05-25,2028-06-14,14,294.7
+4.2.2,Training of secretariat and volunteers,wp,327,340,328,340,2028-06-07,2028-06-23,13,192.2
+4.2.3,Product release assessment,wp,319,340,320,340,2028-05-25,2028-06-23,21,153.8
+4.2.4,"T2 management, PRR package and review",wp,319,340,320,340,2028-05-25,2028-06-23,21,89.7
+4.2.5,PRR - Product Release Review,milestone,340,340,340,340,2028-06-23,2028-06-23,0,0.0

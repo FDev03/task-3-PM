@@ -1,0 +1,82 @@
+month,assignment_id,resource_id,item,amount_eur,rule,source,source_date
+2027-03,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-04,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-05,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-06,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-07,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-08,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-09,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-10,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-11,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-12,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-01,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-02,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-03,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-04,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-05,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-06,NH01-01,NH01,Test/staging server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-03,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-04,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-05,NH02-01,NH02,Test/staging database,54.45,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-06,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-07,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-08,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-09,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-10,NH02-01,NH02,Test/staging database,54.45,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-11,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-12,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-01,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-02,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-03,NH02-01,NH02,Test/staging database,54.45,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-04,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-05,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-06,NH02-01,NH02,Test/staging database,54.46,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-04,NH03-01,NH03,Production server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-05,NH03-01,NH03,Production server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-06,NH03-01,NH03,Production server,31.77,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-04,NH04-01,NH04,Production database,138.55,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-05,NH04-01,NH04,Production database,138.56,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-06,NH04-01,NH04,Production database,138.55,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-07,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-08,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-09,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-10,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-11,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-12,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-01,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-02,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-03,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-04,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-05,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2028-06,NH05-01,NH05,Object storage,1.40,Full calendar month,https://www.ovhcloud.com/it/public-cloud/prices/,2026-11-23
+2027-03,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-04,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-05,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-06,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-07,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-08,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-09,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-10,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-11,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-12,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-01,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-02,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-03,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-04,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-05,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2028-06,NH06-01,NH06,Transactional email,0.00,Full calendar month,https://help.brevo.com/hc/en-us/articles/208589409,2026-11-23
+2027-04,NH07-01,NH07,Payment provider fees,0.00,First month of event window; provisional,https://www.stripe.com/it/pricing/,2026-11-23
+2028-05,NH07-02,NH07,Payment provider fees,8.00,First month of event window; provisional,https://www.stripe.com/it/pricing/,2026-11-23
+2028-04,NH08-01,NH08,Domain name,11.90,First month of event window; provisional,https://hosting.aruba.it/en/domains/domain-registration/,2026-11-23
+2027-03,NH09-01,NH09,Existing development tools,0.00,First month of event window; provisional,"Task 2, DEC-13 (5.000 EUR per PM = costo aziendale x 1,7)",2026-11-23
+2027-04,NH10-01,NH10,Team training subscriptions,1929.78,First month of event window; provisional,https://business.udemy.com/?p=17114 ; cambio BCE https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261109,2026-11-23
+2027-03,NH11-01,NH11,Elaboration travel,28.80,First month of event window; provisional,"https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/ (costo chilometrico ACI 2026, auto media circa 0,48 EUR/km)",2026-11-23
+2027-03,NH11-02,NH11,Elaboration travel,28.80,First month of event window; provisional,"https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/ (costo chilometrico ACI 2026, auto media circa 0,48 EUR/km)",2026-11-23
+2027-03,NH11-03,NH11,Elaboration travel,28.80,First month of event window; provisional,"https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/ (costo chilometrico ACI 2026, auto media circa 0,48 EUR/km)",2026-11-23
+2027-10,NH12-01,NH12,Construction travel,28.80,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+2028-01,NH12-02,NH12,Construction travel,28.80,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+2028-04,NH12-03,NH12,Construction travel,28.80,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+2028-04,NH13-01,NH13,Transition travel,57.60,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+2028-05,NH13-02,NH13,Transition travel,57.60,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+2028-06,NH13-03,NH13,Transition travel,115.20,First month of event window; provisional,https://www.rentago.it/blog/guide-e-consigli-utili/tabelle-aci-2026/,2026-11-23
+,NH14-01,NH14,Booking service API access,,"TBD; excluded, not zero",Part A descriptions; provider not identified,
