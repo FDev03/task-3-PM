@@ -6,7 +6,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
 
 ---
 
-### B1 – Method for estimating the work packages
+### B1 (DEC-35) – Method for estimating the work packages
 - **Contesto:** servono effort e durata di ogni WP. Il Task 2 ha validato una sola stima, quella di COCOMO II (82,9 PM con le fasi esterne), non una per WP.
 - **Alternative:**
   1. solo bottom-up, WP per WP;
@@ -28,7 +28,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
 - **Effetto sui numeri:** totale 82,90 PM = 12.601,1 h = 414.510 € (12.601,1 h × 5.000/152 €/h), uguale al Task 2. Trasversali 18,76 PM. Bottom-up sul campione **638 h contro 652 h top-down (−2,1%)**. Per singolo WP lo scarto va da −11% (modulo C) a +12% (modulo A). Il top-down divide per UFP, il bottom-up conta i processi: A ha più processi per UFP (17 processi per 74 UFP), C meno (22 per 117). Sul totale i due metodi si compensano, quindi si tiene il top-down, che è la stima validata. La differenza per modulo è un'indicazione per il dettaglio di E2 e per la ristima a LCA.
 - **Dove compare:** slide 7, report slide 7.
 
-### B2 – Calendar and working hours
+### B2 (DEC-36) – Calendar and working hours
 - **Contesto:**
   - Un PM vale 152 h con ferie e festivi già esclusi (Task 2).
   - Lo strumento vuole un calendario reale. Se usa 8 h × 21 giorni e in più chiude agosto, ferie e festivi contano due volte.
@@ -49,7 +49,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
   - Agosto ha 12 giorni lavorativi e dicembre 16.
 - **Dove compare:** slide 8, report slide 8.
 
-### B3 – Number of iterations per phase (K6)
+### B3 (DEC-37) – Number of iterations per phase (K6)
 - **Contesto:** il RUP organizza ogni fase in iterazioni. Il numero decide la struttura della WBS della Construction (Francesco) e i punti di controllo.
 - **Alternative:** Construction con 2, 3 o 6 iterazioni. Elaboration con 1 o 2.
 - **Scelta:**
@@ -69,7 +69,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
   - baseline livellata di Giorgio: I1 38, E1 33, E2 50, C1 54, C2 58, C3 67, T1 19, T2 21 (340 giorni, 17,0 mesi).
 - **Dove compare:** slide 8, report slide 8 (e la struttura della WBS, slide 3–4).
 
-### B4 – Complexity increments of 5%
+### B4 (DEC-38) – Complexity increments of 5%
 - **Contesto:** la lezione 08 (56–59) permette di aumentare la durata del 5% per ogni fase "complessa".
 - **Alternative:**
   1. +5% su Elaboration (e su Inception);
@@ -83,7 +83,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
 - **Effetto sui numeri:** nessuno, 17,7 mesi. La regola del prof aumenta del 5% la durata *totale* del progetto per ogni fase complessa: con la sola Elaboration sarebbero 0,9 mesi (17,7 × 5%), tre volte il margine di 0,3 mesi sulla stagione.
 - **Dove compare:** slide 8, report slide 8.
 
-### B5 – Dependencies and lags
+### B5 (DEC-33) – Dependencies and lags
 - **Contesto:** la rete deve contenere solo i vincoli necessari tra WP, senza pensare alle risorse (08/46–51).
 - **Alternative:**
   1. solo FS;
@@ -102,7 +102,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
   - L'attesa delle credenziali (lag di 10 giorni) ha solo 2 giorni di slack: un ritardo del fornitore di più di 2 giorni sposta la fine di E1.
 - **Dove compare:** slide 6 e 9, report slide 6 e 9.
 
-### B6 – Milestones
+### B6 (DEC-34) – Milestones
 - **Contesto:** le milestone misurano l'avanzamento a grana grossa e fissano i punti di controllo (08/49).
 - **Alternative:**
   1. solo le 4 del ciclo di vita;
@@ -131,7 +131,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
   Il PRR cade 39 giorni lavorativi prima della stagione (1/9/2028), 14 giorni prima della data nominale del Task 2 (13/7/2028).
 - **Dove compare:** slide 6, 10 e 16, report slide 6, 10 e 16.
 
-### B7 – Positioning of non-critical work packages
+### B7 (DEC-39) – Positioning of non-critical work packages
 - **Contesto:** un WP con slack si può mettere ASAP o ALAP. Si sceglie guardando rischi, flusso di cassa e saturazione delle risorse (08/81–84).
 - **Alternative:**
   1. tutto ASAP (default dello strumento);
@@ -151,7 +151,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
 - **Effetto sui numeri:** nessuno sulla fine (gli ALAP usano solo slack). Sposta 77 h di ARC+DEV (2.2.7) e 244 h (3.3.7) verso la fine delle loro iterazioni.
 - **Dove compare:** slide 10, report slide 10.
 
-### B8 – Nominal people per work package
+### B8 (DEC-40) – Nominal people per work package
 - **Contesto:** la durata di un WP dipende da quante persone ci lavorano (durata ≠ effort, 08/52). Prima del livellamento si usa un numero "nominale".
 - **Alternative:**
   1. tutti i WP con le persone medie della fase;
@@ -179,7 +179,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
   - **Messaggio per Giorgio (prima del livellamento):** il livellamento deve ridare in E1 circa i 26 giorni che il piano senza risorse "guadagna". Il lavoro di E1 (1.219 h) con i 2 ARC e il TST di K3 non sta in meno di circa 50 giorni.
 - **Dove compare:** slide 8 e 10, report slide 8 e 10.
 
-### B9 – What we hand over to Task 4
+### B9 (DEC-50) – What we hand over to Task 4
 - **Contesto:** il controllo del progetto (lezione 10) e il piano dei rischi del Task 4 partono dalla baseline. Bisogna dire cosa controllare, quando e con quale riferimento.
 - **Alternative:**
   1. passare solo il Gantt e il BAC;
@@ -195,7 +195,7 @@ Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cu
 - **Effetto sui numeri:** nessuno sul piano. È l'ingresso del Task 4.
 - **Dove compare:** slide 16, report slide 16.
 
-### B10 – Non-personnel costs
+### B10 (DEC-51) – Non-personnel costs
 - **Contesto:** il Task 2 (slide 16) ha promesso che hosting, licenze e commissioni dei provider vanno nel budget del Task 3. Il costo di 5.000 €/PM copre solo il personale.
 - **Alternative:**
   1. includere nel BAC anche i costi di esercizio dopo il rilascio (hosting e commissioni dell'associazione);
