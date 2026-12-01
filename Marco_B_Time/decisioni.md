@@ -2,7 +2,7 @@
 
 Formato in `comune/REGOLE.md`, sezione 4. Codici provvisori B1, B2… Francesco li rinumera da DEC-25 all'assemblaggio.
 
-Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al walkthrough della parte A. B1, B3, B5–B8 sono calcolate sulla **bozza** della WBS di Francesco (55 WP, 8 milestone): si ricalcolano con `script/stime.py` e `script/cpm.py` quando la WBS si congela (gio 26/11). B9 e il BAC di B10 aspettano il livellamento (lun 30/11).
+Stato all'1/12: la WBS è quella congelata da Francesco (uguale alla bozza su cui sono state fatte le stime), la baseline è quella livellata da Giorgio (Delivery 6, 340 giorni lavorativi, PRR 23/6/2028). Le date delle milestone e i costi qui sotto sono quelli della baseline.
 
 ---
 
@@ -25,7 +25,7 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
   - Il top-down rispetta il totale validato e la diseconomia di scala (11,1 PM che sei stime separate perderebbero, Task 2 slide 14).
   - La WBS serve anche alla stima bottom-up (08/31). Il confronto dice se la WBS ha dimenticato lavoro (08/103, peccato 2) o se COCOMO è prudente.
   - Presentata come la matrice componente × fase della lezione 06 (06/12).
-- **Effetto sui numeri:** totale 82,90 PM = 12.601,1 h = 414.511 €, uguale al Task 2. Trasversali 18,76 PM. Bottom-up sul campione **638 h contro 652 h top-down (−2,1%)**. Per singolo WP lo scarto va da −11% (modulo C) a +12% (modulo A). Il top-down divide per UFP, il bottom-up conta i processi: A ha molti processi semplici (17 processi, 74 UFP), C pochi processi complessi (22 processi, 117 UFP). Sul totale i due metodi si compensano, quindi si tiene il top-down, che è la stima validata. La differenza per modulo è un'indicazione per il dettaglio di E2 e per la ristima a LCA.
+- **Effetto sui numeri:** totale 82,90 PM = 12.601,1 h = 414.510 € (12.601,1 h × 5.000/152 €/h), uguale al Task 2. Trasversali 18,76 PM. Bottom-up sul campione **638 h contro 652 h top-down (−2,1%)**. Per singolo WP lo scarto va da −11% (modulo C) a +12% (modulo A). Il top-down divide per UFP, il bottom-up conta i processi: A ha più processi per UFP (17 processi per 74 UFP), C meno (22 per 117). Sul totale i due metodi si compensano, quindi si tiene il top-down, che è la stima validata. La differenza per modulo è un'indicazione per il dettaglio di E2 e per la ristima a LCA.
 - **Dove compare:** slide 7, report slide 7.
 
 ### B2 – Calendar and working hours
@@ -65,7 +65,8 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
   - Alpha e beta sono le release della WBS MBASE/RUP (Tabella 50).
 - **Effetto sui numeri** (giorni lavorativi). Con la WBS le ore delle iterazioni sono note, quindi i riferimenti COCOMO per iterazione si dividono in proporzione alle ore (a squadra costante nella fase):
   - riferimenti: I1 35, E1 51, E2 56, C1 55, C2 60, C3 62, T1 15, T2 20;
-  - piano iniziale (CPM senza risorse): I1 34, E1 25, E2 44, C1 59, C2 60, C3 54, T1 18, T2 20.
+  - piano iniziale (CPM senza risorse): I1 34, E1 25, E2 44, C1 59, C2 60, C3 54, T1 18, T2 20;
+  - baseline livellata di Giorgio: I1 38, E1 33, E2 50, C1 54, C2 58, C3 67, T1 19, T2 21 (340 giorni, 17,0 mesi).
 - **Dove compare:** slide 8, report slide 8 (e la struttura della WBS, slide 3–4).
 
 ### B4 – Complexity increments of 5%
@@ -114,20 +115,20 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
   - La ristima Post-Architecture è un WP che finisce in LCA.
   - L'inizio della stagione è una scadenza, non una milestone del progetto.
 - **Motivazione:** mantiene le promesse del Task 2 (slide 18, punti 4 e 5) e dà al Task 4 un punto di controllo ogni 2–3 mesi.
-- **Effetto sui numeri** (piano iniziale, giorno lavorativo e mese dall'inizio, con il mese = 20 giorni):
+- **Effetto sui numeri.** Date della **baseline livellata** di Giorgio (`piano_livellato.csv`, `milestones.csv`), in giorno lavorativo e mese dall'inizio (mese = 20 giorni lavorativi). Tra parentesi il piano iniziale:
 
-  | Milestone | Giorno | Mese | Data |
-  |---|---|---|---|
-  | LCO | 34 | 1,7 | 18/3/2027 |
-  | Framework scelto | 41 | 2,1 | 30/3/2027 |
-  | Credenziali ricevute | 45 | 2,3 | 5/4/2027 |
-  | LCA | 103 | 5,2 | 25/6/2027 |
-  | Alpha 1 | 162 | 8,1 | 30/9/2027 |
-  | Alpha 2 | 222 | 11,1 | 4/1/2028 |
-  | IOC | 276 | 13,8 | 21/3/2028 |
-  | PRR | 314 | 15,7 | 17/5/2028 |
+  | Milestone | Giorno | Mese | Data (baseline) | Piano iniziale |
+  |---|---|---|---|---|
+  | LCO | 38 | 1,9 | 24/3/2027 | 18/3/2027 |
+  | Framework scelto | 55 | 2,8 | 19/4/2027 | 30/3/2027 |
+  | Credenziali ricevute | 57 | 2,9 | 21/4/2027 | 5/4/2027 |
+  | LCA | 121 | 6,1 | 21/7/2027 | 25/6/2027 |
+  | Alpha 1 | 175 | 8,8 | 19/10/2027 | 30/9/2027 |
+  | Alpha 2 | 233 | 11,7 | 20/1/2028 | 4/1/2028 |
+  | IOC | 300 | 15,0 | 26/4/2028 | 21/3/2028 |
+  | PRR | 340 | 17,0 | 23/6/2028 | 17/5/2028 |
 
-  Le date cambiano dopo il livellamento.
+  Il PRR cade 39 giorni lavorativi prima della stagione (1/9/2028), 14 giorni prima della data nominale del Task 2 (13/7/2028).
 - **Dove compare:** slide 6, 10 e 16, report slide 6, 10 e 16.
 
 ### B7 – Positioning of non-critical work packages
@@ -174,19 +175,24 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
 
   - Il picco dell'Elaboration viene dalle sei baseline dei requisiti in parallelo: nessun vincolo logico le mette in fila, e i vincoli non guardano le risorse. Per questo E1 dura 25 giorni invece di 51, e il piano iniziale finisce in 15,7 mesi invece di 17,7.
   - **Anche il PM è sovraccarico in C3:** la gestione (0,57) e il piano della Transition (3.3.8, 0,7) si sovrappongono per 22 giorni, quindi 1,27 contro 0,7.
-  - **Messaggio per Giorgio:** il livellamento deve ridare in E1 circa i 26 giorni che il piano senza risorse "guadagna". Il lavoro di E1 (1.219 h) con i 2 ARC e il TST di K3 non sta in meno di circa 50 giorni.
+  - **Esito del livellamento (Giorgio):** 340 giorni lavorativi, 17,0 mesi, nessuna sovrallocazione con i 6,7 FTE di K3. E1 passa da 25 a 33 giorni, il picco iniziale era 17,3 FTE.
+  - **Messaggio per Giorgio (prima del livellamento):** il livellamento deve ridare in E1 circa i 26 giorni che il piano senza risorse "guadagna". Il lavoro di E1 (1.219 h) con i 2 ARC e il TST di K3 non sta in meno di circa 50 giorni.
 - **Dove compare:** slide 8 e 10, report slide 8 e 10.
 
 ### B9 – What we hand over to Task 4
-- **Contesto:** il controllo del progetto (lezione 10) e il piano dei rischi partono dalla baseline.
-- **Scelta:** `[[dopo il livellamento]]`. Candidati dal piano iniziale (da ricontrollare sul piano livellato):
-  - percorso critico tecnico: baseline C → modello dei dati → architettura candidata → ispezione → baseline architetturale → ristima → LCA → modulo B → alpha 1 → modulo C → alpha 2 → modulo D → beta → IOC → installazione → pilota → collaudo → PRR;
-  - quasi critici (slack ≤ 5 giorni): catena delle credenziali di prenotazione (2), le altre baseline (1–3), valutazione del framework (4), componenti critici (3), modulo A (3), correzioni e formazione in T2 (4).
-  - task critici e quasi critici (slack ≤ 5 gg);
-  - milestone di controllo;
-  - periodo di reporting (K7);
-  - BAC e curva BCWS di Giorgio;
-  - i 4 rischi del Task 2 collocati sul piano: privacy dei certificati in E2 e C1, ritardo sulla stagione in T2, cambi dei requisiti nelle iterazioni C, incertezza della stima a LCA.
+- **Contesto:** il controllo del progetto (lezione 10) e il piano dei rischi del Task 4 partono dalla baseline. Bisogna dire cosa controllare, quando e con quale riferimento.
+- **Alternative:**
+  1. passare solo il Gantt e il BAC;
+  2. passare anche i punti di controllo: percorso critico, milestone, reporting period, curva dei costi pianificati e la posizione dei rischi del Task 2 nel piano.
+- **Scelta:** 2. Sulla baseline livellata (`logical_cpm.csv` di Giorgio):
+  - **percorso critico:** Inception intera, poi in E1 ambiente di sviluppo, baseline dei moduli C e D, spike dei pagamenti, modello dei dati, architettura candidata e ispezione; in E2 baseline architetturale, componenti critici, valutazione, ristima e pacchetto LCA; in C1 modulo A e integrazione; in C2 modulo C e integrazione; in Transition installazione, pilota e collaudo del rilascio;
+  - **quasi critici (slack 1–5 giorni):** in C3 modulo D, integrazione della beta e pacchetto IOC (1), le baseline dei moduli A e B (1–2), la catena delle credenziali di prenotazione (3), il piano di deployment (2), il modulo B in C1 (2), preparazione della Transition (3), correzioni e formazione in T2 (5);
+  - **milestone di controllo:** le 8 di B6, una ogni 2–3 mesi;
+  - **reporting period:** status meeting ogni due settimane (K7), circa 34 nella durata della baseline;
+  - **cost baseline:** curva mensile cumulata di Giorgio, BAC 418.770 €;
+  - **rischi del Task 2 sul piano:** privacy dei certificati in E2 (componenti critici) e C1 (modulo B); ritardo sulla stagione in T1–T2, con 39 giorni lavorativi di margine; cambi dei requisiti nelle iterazioni C, dove ogni alpha è un punto per accorgersene; incertezza della stima alla ristima Post-Architecture, prima di LCA.
+- **Motivazione:** un piano serve a controllare il progetto. Il percorso critico dice dove un ritardo sposta il PRR, il reporting period dice ogni quanto lo si vede, la curva cumulata è il BCWS dell'earned value (lezione 10). Collocare i rischi nel piano dice al Task 4 quando ognuno può accadere.
+- **Effetto sui numeri:** nessuno sul piano. È l'ingresso del Task 4.
 - **Dove compare:** slide 16, report slide 16.
 
 ### B10 – Non-personnel costs
@@ -194,11 +200,11 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
 - **Alternative:**
   1. includere nel BAC anche i costi di esercizio dopo il rilascio (hosting e commissioni dell'associazione);
   2. nel BAC solo i costi del progetto fino al PRR, e i costi di esercizio a parte, come informazione per il cliente.
-- **Scelta:** 2. Totale progetto **4.345 €** (1,05% del costo del personale), in `dati/costi_non_personale.csv`:
-  - hosting OVHcloud (test e staging dall'Elaboration, produzione dall'IOC): 1.977 €;
+- **Scelta:** 2. Totale progetto **4.260 €** (1,03% del costo del personale), in `dati/costi_non_personale.csv`, con i mesi allineati alla baseline di Giorgio. La prima versione sui mesi medi del Task 2 dava 4.345 €: con le date della baseline (PRR a giugno 2028) l'ambiente di test e staging si paga 16 mesi invece di 17.
+  - hosting OVHcloud (test e staging da marzo 2027, produzione da aprile 2028): 1.891 €;
   - formazione del team sul framework: 1.930 €;
   - trasferte (ACI 0,48 €/km): 403 €;
-  - storage: 15 €;
+  - storage: 17 €;
   - dominio: 12 €;
   - pagamenti di prova Stripe: 8 €;
   - licenze già possedute: 0 €, perché sono costi generali già nel fattore 1,7 (DEC-13).
@@ -208,5 +214,5 @@ Stato al 25/11: K1, K2 e K6 registrate in `comune/KICKOFF.md`, da confermare al 
   - I costi di esercizio si danno al cliente, così il Task 2 mantiene la promessa:
     - produzione circa 2.044 €/anno;
     - Stripe 1,5% + 0,25 € a pagamento: con l'ipotesi di 600 pagamenti da 150 € circa 1.500 €/anno.
-- **Effetto sui numeri:** BAC = 414.511 + 4.345 = **418.856 €** `[[da confermare con budget_mensile.csv di Giorgio]]`. Ogni prezzo ha fonte e data (23/11/2026), IVA esclusa.
+- **Effetto sui numeri:** personale **414.510 €** (12.601,1 h × 5.000/152 €/h), non personale **4.260 €**, **BAC 418.770 €**, uguale al `budget_mensile.csv` di Giorgio. Ogni prezzo ha fonte e data (23/11/2026), IVA esclusa.
 - **Dove compare:** slide 15 (Giorgio) e report, slide 16.
