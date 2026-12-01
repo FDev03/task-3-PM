@@ -12,7 +12,7 @@ Numeri di riferimento:
 
 ---
 
-### C1 – Roles, people and cost
+### C1 (DEC-41) – Roles, people and cost
 - **Contesto:** il team è fissato dalla K3. Per ogni risorsa limitata servono costo e disponibilità massima (08/87). Il costo deve tornare con il Task 2, che usa un solo costo per PM (DEC-13).
 - **Alternative:**
   1. tariffe diverse per ruolo, con la media che torna a 5.000 €/PM;
@@ -27,7 +27,7 @@ Numeri di riferimento:
 - **Effetto sui numeri:** personale = 12.601,1 h × 32,89 €/h = 414.510 €. Nel Task 2 era 414.500 €: la differenza viene dagli 0,3 h di arrotondamento della WBS.
 - **Dove compare:** slide 11, report slide 11.
 
-### C2 – Resource types
+### C2 (DEC-42) – Resource types
 - **Contesto:** la lezione distingue risorse a disponibilità limitata, a disponibilità illimitata ed economiche (08/86–89). Solo le prime entrano nel livellamento.
 - **Alternative:**
   1. trattare tutto il non personale come un unico costo forfettario;
@@ -40,7 +40,7 @@ Numeri di riferimento:
 - **Effetto sui numeri:** 13 voci non di personale, 4.260 € in tutto (C7).
 - **Dove compare:** slide 11, report slide 11.
 
-### C3 – Allocation criterion
+### C3 (DEC-43) – Allocation criterion
 - **Contesto:** una risorsa limitata si può allocare a un task in tre modi: in percentuale del suo tempo, in ore, oppure in ore con una percentuale giornaliera (08/91). Prima ancora serve sapere quante ore di ogni WP sono di ciascun ruolo, perché `stime.csv` dà l'effort del WP e `wbs.csv` solo quali ruoli ci lavorano.
 - **Alternative:**
   1. percentuale fissa per tutta la durata del WP;
@@ -56,7 +56,7 @@ Numeri di riferimento:
   - L'effort di ogni WP resta quello di `stime.csv`, e i ruoli di ogni WP restano quelli di `wbs.csv`.
 - **Dove compare:** slide 11, report slide 11.
 
-### C4 – Team continuity
+### C4 (DEC-44) – Team continuity
 - **Contesto:** le persone vanno usate in modo continuo, senza ingressi e uscite a metà progetto, perché ogni ingresso ha un costo e una curva di apprendimento (08/86). Il profilo del Task 2 però sale da 2,4 persone nell'Inception a 6,0 nella Construction, quindi con un team fisso nelle fasi leggere qualcuno ha meno lavoro.
 - **Alternative:**
   1. far entrare le persone quando servono, seguendo il profilo del Task 2;
@@ -71,7 +71,7 @@ Numeri di riferimento:
   - Questa sotto-allocazione ha un rischio: chi viene usato su altro potrebbe non essere disponibile subito quando serve di nuovo (08/90). Passa al Task 4.
 - **Dove compare:** slide 11 e 12, report slide 11 e 12.
 
-### C5 – Leveling method
+### C5 (DEC-45) – Leveling method
 - **Contesto:**
   - Il piano iniziale con i 7 della K3 non si può eseguire. Il carico è calcolato per persona e per giorno, con le ore di ogni WP distribuite in modo uniforme sulla sua durata: picco di 17,3 persone equivalenti contro 6,7, e 2.419 h di sovraccarico in 757 giornate-persona, su tutte e 7 le persone.
   - Le medie per fase non bastano: un mese può avere persone ferme e altre al 200%, e vanno evitate sia la sovra-allocazione sia la sotto-allocazione (08/90).
@@ -111,7 +111,7 @@ Numeri di riferimento:
   - **Ipotesi da dichiarare nel deck:** il costo di coordinamento di più persone sullo stesso WP non è stimato, e la quota sui legami SS è un'ipotesi di pianificazione, non una regola del corso. Il primo passa al Task 4 come rischio.
 - **Dove compare:** slide 12, 13 e 14, report slide 12, 13 e 14.
 
-### C6 – Construction peak
+### C6 (DEC-46) – Construction peak
 - **Contesto:** la Construction chiede 6,0 persone medie con 5–6 sviluppatori (Task 2), ma i DEV sono 3. Il lavoro di sviluppo è 7.018 h, e i 3 DEV ne hanno circa 7.750 in 340 giorni, quasi tutte concentrate nella Construction. Il PM rientra negli 82,9 PM e non può sviluppare.
 - **Alternative:**
   1. ogni persona fa solo il lavoro del suo ruolo: è il caso da 471 giorni di C5;
@@ -143,7 +143,7 @@ Numeri di riferimento:
   - **Indipendenza del test:** 77 h di test sono fatte da DEV nei WP di integrazione a cui lavorano anche come sviluppatori. L'accettazione e la valutazione finale (4.2.3) restano al TST. È un rischio da passare al Task 4.
 - **Dove compare:** slide 13, report slide 13.
 
-### C7 – Non-personnel costs in the budget
+### C7 (DEC-47) – Non-personnel costs in the budget
 - **Contesto:** Marco ha raccolto 13 voci con fonte e data (B10, 4.345 €), calcolate sui 17 mesi del piano iniziale. Il budget dice quanto si spende e anche quando (08/100), e la baseline ha date diverse.
 - **Alternative:**
   1. tenere il totale di Marco così com'è;
@@ -161,7 +161,7 @@ Numeri di riferimento:
   - Marco aggiorna B10 e la slide 16 con questi numeri.
 - **Dove compare:** slide 15, report slide 15 (e slide 16 di Marco per il BAC).
 
-### C8 – Overhead
+### C8 (DEC-48) – Overhead
 - **Contesto:** il costo delle risorse interne deve comprendere l'overhead, di solito standardizzato a livello aziendale (08/99). Il costo per PM del Task 2 è già il costo aziendale × 1,7 (Task 2, DEC-13).
 - **Alternative:**
   1. aggiungere al budget le spese generali e gli strumenti di sviluppo che l'azienda ha già;
@@ -171,7 +171,7 @@ Numeri di riferimento:
 - **Effetto sui numeri:** nessuno sul BAC. Evita di gonfiarlo.
 - **Dove compare:** slide 15, report slide 15.
 
-### C9 – Risk reserve
+### C9 (DEC-49) – Risk reserve
 - **Contesto:** il budget del Task 3 è la baseline dei costi, cioè il riferimento con cui si misura l'avanzamento con l'earned value (lezione 10). La riserva per i rischi dipende dall'analisi dei rischi, che è il Task 4.
 - **Alternative:**
   1. aggiungere ora una percentuale fissa di riserva;
